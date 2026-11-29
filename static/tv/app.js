@@ -37,10 +37,7 @@
      ar:'من حلقة أطفال أصلية ثلاثية الأبعاد: يفتح ليو وميا صندوقًا سحريًا فتقفز منه كرةٌ حمراء عملاقة.'},
     {f:'11_billboard_character_ai_ad', t:'Spotted in Downtown', s:'Character + motion graphics', cat:'AI video ad · self-promo', dur:'0:15', label:'Self-promo',
      desc:'A fluffy 3D creature walks through Downtown Dubai and stops under a giant billboard: \u201cYour brand could be up here next.\u201d',
-     ar:'مخلوقٌ ثلاثي الأبعاد يتجول في وسط دبي ويتوقف أسفل لوحةٍ إعلانية ضخمة.'},
-    {f:'12_scenelabs_social_cover_design', t:'Social Cover Card', s:'Ad & social design', cat:'Design · 4:5 social cover', dur:'Still', label:'Design', img:true,
-     desc:'A lookbook-style cover card: a cinematic still of a glowing gift box above a clean serif title in English and Arabic, made for chat apps and social feeds.',
-     ar:'بطاقة غلاف بمقاس ٤:٥ بأسلوب الكتيّبات الفاخرة، بعنوانٍ أنيق بالعربية والإنجليزية.'}
+     ar:'مخلوقٌ ثلاثي الأبعاد يتجول في وسط دبي ويتوقف أسفل لوحةٍ إعلانية ضخمة.'}
   ];
 
   const $ = s => document.querySelector(s);
