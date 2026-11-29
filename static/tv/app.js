@@ -96,6 +96,7 @@
     foot1:'© 2026 عائشة اليماحي · SceneLabs', foot2:'جميع المرئيات مولّدة بالذكاء الاصطناعي ومن تحريري. الإعلانات المفاهيمية أعمال تجريبية.',
     pillAria:'تواصل سريع', guidePill:'الدليل', guideKicker:'SceneLabs TV · دليل البرامج', guideTitle:'ماذا يُعرض <em>الليلة</em>',
     closeGuide:'إغلاق الدليل',
+    studioLink:'قصة الاستوديو &larr;',
     /* dynamic */
     chFull:'القناة', noSignal:'لا إشارة على القناة ', mute:'كتم', volBars:'صوت ▮▮▮▮▮▮▮▮▯▯', volMax:'صوت ▮▮▮▮▮▮▮▮▮▮',
     play:'▶ تشغيل', pause:'❚❚ إيقاف مؤقّت', onNow:'يُعرض الآن'
