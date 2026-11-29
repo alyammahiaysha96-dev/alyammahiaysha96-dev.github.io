@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>SceneLabs · AI video ads & Pixar-style 3D story videos by Aaesha Alyammahi</title>
+<meta name="description" content="I create AI video ads and Pixar-style 3D story videos for brands. Tune in to my screening room and watch the reel. WhatsApp or email me to book your video.">
+<meta name="theme-color" content="#0b0607">
+<link rel="canonical" href="https://alyammahiaysha96-dev.github.io/tv/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="SceneLabs · AI video ads & 3D story videos">
+<meta property="og:description" content="Step into my screening room. Grab the remote and flip through my AI video ads and Pixar-style 3D stories.">
+<meta property="og:url" content="https://alyammahiaysha96-dev.github.io/tv/">
+<meta property="og:image" content="https://alyammahiaysha96-dev.github.io/tv/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/favicon.png">
+<link rel="apple-touch-icon" href="img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700&family=VT323&family=IBM+Plex+Sans+Arabic:wght@400;500&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/scenelabs_showreel_frame.jpg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="room" aria-hidden="true">
+  <div class="room__ambient" id="ambient"></div>
+  <div class="room__glow"></div>
+  <div class="room__grain"></div>
+  <div class="room__vignette"></div>
+</div>
+
+<header class="top">
+  <a class="brand" href="#top" aria-label="SceneLabs home"><span class="brand__dot"></span>SceneLabs</a>
+  <div class="onair"><span class="onair__led"></span>Now screening</div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <p class="eyebrow">The screening room of Aaesha Alyammahi</p>
+    <h1 class="hero__title"><span class="hero__name">Scene<em>Labs</em></span></h1>
+    <div class="hero__side">
+      <p class="hero__line">AI video ads &amp; Pixar-style 3D story videos</p>
+      <p class="hero__intro">I'm Aaesha. I write, generate and edit every frame myself, from the first story idea to the final cut, so your brand gets a cinematic ad without a film crew. Pick up the remote and flip through my reel.</p>
+      <p class="hero__ar" lang="ar" dir="rtl">إعلانات فيديو بالذكاء الاصطناعي وقصص كرتونية ثلاثية الأبعاد</p>
+    </div>
+  </section>
+
+  <section class="stage" aria-label="Screening room">
+    <div class="theatre">
+      <div class="curtain curtain--l" aria-hidden="true"></div>
+      <div class="curtain curtain--r" aria-hidden="true"></div>
+
+      <div class="tv" id="tv">
+        <div class="tv__bezel">
+          <div class="screen is-off" id="screen">
+            <div class="screen__picture" id="picture">
+              <div class="screen__backdrop" id="backdrop"></div>
+              <video id="video" playsinline muted preload="none" aria-label="Portfolio video"></video>
+              <img id="still" class="screen__still" alt="" hidden>
+              <canvas id="static" class="screen__static" width="160" height="90" aria-hidden="true"></canvas>
+              <div class="osd" id="osd" aria-live="polite">
+                <div class="osd__ch"><span>CH</span> <b id="osdNum">01</b></div>
+                <div class="osd__title" id="osdTitle">Showreel</div>
+              </div>
+              <div class="osd-vol" id="osdVol" aria-hidden="true"></div>
+              <div class="lower" id="lower">
+                <span class="lower__tag" id="lowerTag">Showreel</span>
+                <span class="lower__label" id="lowerLabel"></span>
+              </div>
+              <button class="unmute" id="unmuteChip" type="button"><span class="unmute__icon" aria-hidden="true"></span>Tap for sound</button>
+              <div class="screen__scan" aria-hidden="true"></div>
+              <div class="screen__progress" aria-hidden="true"><i id="progress"></i></div>
+            </div>
+            <div class="screen__offmsg" id="offmsg">
+              <span>Press</span><span class="pwr-ico" aria-hidden="true"></span><span>to tune in</span>
+            </div>
+            <div class="screen__glass" aria-hidden="true"></div>
+          </div>
+        </div>
+        <div class="tv__brand" aria-hidden="true">SceneLabs</div>
+        <div class="tv__led" id="tvLed" aria-hidden="true"></div>
+      </div>
+      <div class="floor-glow" aria-hidden="true"></div>
+      <svg class="seats" viewBox="0 0 1200 140" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+        <defs>
+          <linearGradient id="seatG" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="var(--glow-soft)"/>
+            <stop offset=".18" stop-color="#2a0d14"/>
+            <stop offset="1" stop-color="#0a0405"/>
+          </linearGradient>
+        </defs>
+        <g fill="url(#seatG)">
+          <path d="M0 140V70q0-22 22-22h70q22 0 22 22v70z"/><path d="M128 140V64q0-22 22-22h80q22 0 22 22v76z"/><path d="M266 140V60q0-22 22-22h86q22 0 22 22v80z"/><path d="M410 140V58q0-22 22-22h88q22 0 22 22v82z"/><path d="M556 140V57q0-22 22-22h88q22 0 22 22v83z"/><path d="M702 140V58q0-22 22-22h88q22 0 22 22v82z"/><path d="M848 140V60q0-22 22-22h86q22 0 22 22v80z"/><path d="M992 140V64q0-22 22-22h80q22 0 22 22v76z"/><path d="M1130 140V70q0-22 22-22h48v92z"/>
+        </g>
+      </svg>
+    </div>
+
+    <aside class="np" id="nowPlaying" aria-live="polite">
+      <div class="np__meta"><span class="np__ch" id="npCh">CH 01</span><span class="np__dur" id="npDur">1:01</span><span class="np__label" id="npLabel"></span></div>
+      <h2 class="np__title" id="npTitle">SceneLabs Showreel 2026</h2>
+      <p class="np__cat" id="npCat">Showreel</p>
+      <p class="np__desc" id="npDesc"></p>
+      <p class="np__ar" id="npAr" lang="ar" dir="rtl"></p>
+    </aside>
+
+    <div class="remote-wrap">
+      <div class="remote" id="remote" role="group" aria-label="TV remote">
+        <div class="remote__ir" aria-hidden="true"></div>
+        <div class="r-row r-top">
+          <button class="rb rb--power" data-act="power" aria-label="Power"><span class="pwr-ico" aria-hidden="true"></span></button>
+          <span class="remote__led" id="remoteLed" aria-hidden="true"></span>
+          <button class="rb rb--round rb--mute" data-act="mute" aria-label="Mute or unmute" id="muteBtn"><span class="ico-spk" aria-hidden="true"></span></button>
+        </div>
+
+        <div class="r-row r-nav">
+          <div class="rocker" aria-label="Volume">
+            <button class="rk rk--up" data-act="volup" aria-label="Volume up / unmute">+</button>
+            <span class="rk__lbl">VOL</span>
+            <button class="rk rk--dn" data-act="voldown" aria-label="Volume down / mute">&minus;</button>
+          </div>
+          <div class="dpad">
+            <button class="dp dp--up" data-act="next" aria-label="Next channel"><i></i></button>
+            <button class="dp dp--rt" data-act="next" aria-label="Next channel"><i></i></button>
+            <button class="dp dp--dn" data-act="prev" aria-label="Previous channel"><i></i></button>
+            <button class="dp dp--lt" data-act="prev" aria-label="Previous channel"><i></i></button>
+            <button class="dp-ok" data-act="ok" aria-label="Play or pause">OK</button>
+          </div>
+          <div class="rocker" aria-label="Channel">
+            <button class="rk rk--up" data-act="next" aria-label="Channel up">&#9650;</button>
+            <span class="rk__lbl">CH</span>
+            <button class="rk rk--dn" data-act="prev" aria-label="Channel down">&#9660;</button>
+          </div>
+        </div>
+
+        <div class="r-keys" id="keys">
+          <button class="rb rb--key" data-num="1">1</button><button class="rb rb--key" data-num="2">2</button><button class="rb rb--key" data-num="3">3</button>
+          <button class="rb rb--key" data-num="4">4</button><button class="rb rb--key" data-num="5">5</button><button class="rb rb--key" data-num="6">6</button>
+          <button class="rb rb--key" data-num="7">7</button><button class="rb rb--key" data-num="8">8</button><button class="rb rb--key" data-num="9">9</button>
+          <button class="rb rb--key rb--txt" data-act="guide" aria-label="Menu / Guide: all videos">GUIDE</button><button class="rb rb--key" data-num="0">0</button><button class="rb rb--key rb--txt" data-act="info" aria-label="Show video info">INFO</button>
+        </div>
+
+        <div class="r-apps">
+          <a class="app app--wa" id="waBtn" href="https://wa.me/971502701314" target="_blank" rel="noopener" aria-label="WhatsApp me">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2c0 1.3.9 2.5 1 2.7.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>
+            <span>WhatsApp</span>
+          </a>
+          <a class="app app--mail" href="mailto:hello@getscenelabs.com?subject=Video%20ad%20enquiry%20(SceneLabs)" aria-label="Email me">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M3.5 6.5h17v11h-17zM4 7l8 6 8-6"/></svg><span>Email</span>
+          </a>
+          <a class="app app--ig" href="https://www.instagram.com/scenelabs0/" target="_blank" rel="noopener" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor"/></svg><span>Instagram</span>
+          </a>
+          <a class="app app--tt" href="https://www.tiktok.com/@scenelabs" target="_blank" rel="noopener" aria-label="TikTok">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.6 3c.3 2.2 1.6 3.6 3.9 3.8v3a7 7 0 0 1-3.9-1.2v6.1a5.6 5.6 0 1 1-5.6-5.6c.3 0 .6 0 .9.1v3.1a2.6 2.6 0 1 0 1.7 2.4V3z"/></svg><span>TikTok</span>
+          </a>
+          <a class="app app--yt" href="https://www.youtube.com/@scenelabs0" target="_blank" rel="noopener" aria-label="YouTube">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M21.6 7.2a2.6 2.6 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4a2.6 2.6 0 0 0-1.8 1.8C2 8.8 2 12 2 12s0 3.2.4 4.8a2.6 2.6 0 0 0 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.6 2.6 0 0 0 1.8-1.8c.4-1.6.4-4.8.4-4.8s0-3.2-.4-4.8zM10 15V9l5.2 3z"/></svg><span>YouTube</span>
+          </a>
+        </div>
+        <div class="remote__logo" aria-hidden="true">Scene<em>Labs</em><small>AI VIDEO · CH 01–13</small></div>
+      </div>
+      <p class="remote-hint">Use the remote, or your keyboard: ← → to switch, <kbd>M</kbd> sound, <kbd>G</kbd> guide</p>
+    </div>
+  </section>
+
+  <section class="make" id="make">
+    <h2 class="sec-title">What I <em>make</em></h2>
+    <div class="make__grid">
+      <article class="card"><span class="card__n">01</span><h3>AI video ads</h3><p>Short, scroll-stopping ads for Reels, TikTok and Shorts. Story hook, product hero shots, captions and voice-over in Arabic or English.</p></article>
+      <article class="card"><span class="card__n">02</span><h3>Pixar-style 3D stories</h3><p>Warm, character-led 3D story videos that sell a feeling: family moments, kids' episodes, and recurring characters that stay on-model.</p></article>
+      <article class="card"><span class="card__n">03</span><h3>Explainers &amp; social</h3><p>Talking-object explainers, lip-sync characters and social designs that make one idea land in seconds.</p></article>
+    </div>
+    <p class="make__note">Channels 2–8 are concept ads (spec work) I made on my own initiative to show what's possible. They are not commissioned client work.</p>
+  </section>
+
+  <section class="contact" id="contact">
+    <p class="eyebrow">Your brand could be on this screen next</p>
+    <h2 class="contact__title">Let's make your <em>ad</em>.</h2>
+    <p class="contact__ar" lang="ar" dir="rtl">تواصل معي، ولنحوّل فكرتك إلى فيديو يُشاهَد.</p>
+    <div class="contact__btns">
+      <a class="btn btn--wa" href="https://wa.me/971502701314" target="_blank" rel="noopener">WhatsApp +971 50 270 1314</a>
+      <a class="btn btn--ghost" href="mailto:hello@getscenelabs.com?subject=Video%20ad%20enquiry%20(SceneLabs)">hello@getscenelabs.com</a>
+    </div>
+    <div class="socials">
+      <a href="https://www.instagram.com/scenelabs0/" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://www.tiktok.com/@scenelabs" target="_blank" rel="noopener">TikTok</a>
+      <a href="https://www.youtube.com/@scenelabs0" target="_blank" rel="noopener">YouTube</a>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <span>© 2026 Aaesha Alyammahi · SceneLabs</span>
+  <span>All visuals AI-generated and edited by me. Concept ads are spec work.</span>
+</footer>
+
+<nav class="pill" aria-label="Quick contact">
+  <span class="pill__live"><i></i><b id="pillCh">CH 01</b></span>
+  <a href="https://wa.me/971502701314" target="_blank" rel="noopener" class="pill__wa">WhatsApp</a>
+  <a href="mailto:hello@getscenelabs.com?subject=Video%20ad%20enquiry%20(SceneLabs)">Email</a>
+  <button type="button" data-act="guide" class="pill__guide">Guide</button>
+</nav>
+
+<div class="guide" id="guide" role="dialog" aria-modal="true" aria-labelledby="guideTitle" hidden>
+  <div class="guide__panel">
+    <div class="guide__head">
+      <div>
+        <p class="guide__kicker">SceneLabs TV · Programme guide</p>
+        <h2 id="guideTitle">What's on <em>tonight</em></h2>
+      </div>
+      <div class="guide__clock" id="guideClock">--:--</div>
+      <button class="guide__close" id="guideClose" aria-label="Close guide">✕</button>
+    </div>
+    <ol class="guide__grid" id="guideGrid"></ol>
+  </div>
+</div>
+
+<script src="app.js" defer></script>
+</body>
+</html>
