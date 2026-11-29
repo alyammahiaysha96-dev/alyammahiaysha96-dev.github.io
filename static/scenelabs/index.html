@@ -144,6 +144,14 @@ footer .small{font-size:.75rem}
 html[data-theme=light] :is(h1 span,.part-no,.scene-no,.brand em,.scene-tag span){color:color-mix(in srgb,var(--glow) 45%,#1a1208)}
 @media (prefers-color-scheme:light){html[data-theme=auto] :is(h1 span,.part-no,.scene-no,.brand em,.scene-tag span){color:color-mix(in srgb,var(--glow) 45%,#1a1208)}}
 .anchor{display:block;position:relative;top:-80px;visibility:hidden;height:0}
+.btn.whatsapp{background:#25D366;color:#fff;border-color:transparent;box-shadow:0 8px 24px rgba(37,211,102,.35);gap:.45rem}
+.btn.whatsapp svg{flex-shrink:0;width:20px;height:20px}
+.btn.whatsapp:hover{filter:brightness(1.05)}
+.footer-contact{margin:0 0 1.4rem}
+footer.legal{padding-bottom:calc(3.5rem + 72px + env(safe-area-inset-bottom,0px))}
+.wa-float{position:fixed;right:max(1rem,env(safe-area-inset-right));bottom:max(1rem,env(safe-area-inset-bottom));z-index:8;width:56px;height:56px;border-radius:50%;background:#25D366;color:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 8px 24px rgba(37,211,102,.45);text-decoration:none}
+.wa-float:hover{transform:translateY(-1px);filter:brightness(1.05)}
+.wa-float svg{width:28px;height:28px}
 </style>
 <script>(function(){var h=location.hash.replace('#','');var t=(h==='light'||h==='dark')?h:(localStorage.getItem('sl-theme')||'');if(t)document.documentElement.dataset.theme=t;})();</script>
 </head>
@@ -170,6 +178,7 @@ html[data-theme=light] :is(h1 span,.part-no,.scene-no,.brand em,.scene-tag span)
       <a class="btn primary" href="#gifts">UAE gift shelf</a>
       <a class="btn ghost" href="#tools">The Director's Kit</a>
       <a class="btn ghost" href="#brands">Book a scene</a>
+      <a class="btn whatsapp" href="https://wa.me/971502701314?text=Hi%20SceneLabs%2C%20I%20saw%20your%20picks%20page%20and%20I%27d%20like%20an%20AI%20ad%20video%20for%20my%20brand." target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.435 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg> WhatsApp us</a>
     </div>
     </div>
     <dl class="hero-slate" aria-hidden="true">
@@ -204,7 +213,7 @@ html[data-theme=light] :is(h1 span,.part-no,.scene-no,.brand em,.scene-tag span)
   <header class="scene-head">
     <p class="scene-no">SCENE 01</p>
     <h3 class="scene-title" id="h-gifts">The UAE Gift Shelf</h3>
-    <p class="scene-tag">National Day (2 Dec) &amp; New Year <span aria-hidden="true">•</span> Ships in the UAE · Amazon.ae</p>
+    <p class="scene-tag">National Day (2 Dec) & New Year <span aria-hidden="true">•</span> Ships in the UAE · Amazon.ae</p>
     <p class="scene-blurb">Calm, cosy gifts for the people who keep you going. Real Amazon.ae listings, delivered across the Emirates.</p>
   </header>
   <p class="swipe" aria-hidden="true">Swipe the shelf →</p>
@@ -347,7 +356,7 @@ html[data-theme=light] :is(h1 span,.part-no,.scene-no,.brand em,.scene-tag span)
   <header class="scene-head">
     <p class="scene-no">SCENE 02</p>
     <h3 class="scene-title" id="h-crew">The Crew Shelf</h3>
-    <p class="scene-tag">Desk &amp; on-set gear <span aria-hidden="true">•</span> Creator gear · Amazon.ae</p>
+    <p class="scene-tag">Desk & on-set gear <span aria-hidden="true">•</span> Creator gear · Amazon.ae</p>
     <p class="scene-blurb">Small, affordable kit for a phone shoot that looks like a film. All on Amazon.ae.</p>
   </header>
   <p class="swipe" aria-hidden="true">Swipe the shelf →</p>
@@ -411,10 +420,10 @@ html[data-theme=light] :is(h1 span,.part-no,.scene-no,.brand em,.scene-tag span)
       <div><dt>Take</dt><dd>03</dd></div>
       <div class="role"><dt>Role</dt><dd>The Gaffer&#x27;s Kit</dd></div>
     </dl>
-    <h3 class="name">Video Making Kit with Remote Control, LED Fill Light, Mini Microphone, Smartphone Holder &amp; Tripod</h3>
+    <h3 class="name">Video Making Kit with Remote Control, LED Fill Light, Mini Microphone, Smartphone Holder & Tripod</h3>
     <p class="price"><span>Price</span> Live price on Amazon.ae</p>
     <p class="why">Light, mic and tripod in one box: the cheapest way to get a phone shoot looking professional.</p>
-    <a class="cta" href="https://www.amazon.ae/dp/B0HDJ7RP1J?tag=heynuvora-21" rel="sponsored nofollow noopener noreferrer" target="_blank">Take this <span aria-hidden="true">→</span><span class="sr"> : Video Making Kit with Remote Control, LED Fill Light, Mini Microphone, Smartphone Holder &amp; Tripod on Amazon.ae (affiliate link, opens in a new tab)</span></a>
+    <a class="cta" href="https://www.amazon.ae/dp/B0HDJ7RP1J?tag=heynuvora-21" rel="sponsored nofollow noopener noreferrer" target="_blank">Take this <span aria-hidden="true">→</span><span class="sr"> : Video Making Kit with Remote Control, LED Fill Light, Mini Microphone, Smartphone Holder & Tripod on Amazon.ae (affiliate link, opens in a new tab)</span></a>
     <p class="src">Amazon.ae · affiliate link</p>
   </div>
 </li>
@@ -598,10 +607,10 @@ html[data-theme=light] :is(h1 span,.part-no,.scene-no,.brand em,.scene-tag span)
       <div><dt>Take</dt><dd>01</dd></div>
       <div class="role"><dt>Role</dt><dd>The Burnt-Pan Medic</dd></div>
     </dl>
-    <h3 class="name">Bar Keepers Friend Superior Cookware Cleanser &amp; Polish, 12 oz</h3>
+    <h3 class="name">Bar Keepers Friend Superior Cookware Cleanser & Polish, 12 oz</h3>
     <p class="price"><span>Price</span> Live price on Amazon.com</p>
     <p class="why">The cleanser we used to bring the burnt pan back to life.</p>
-    <a class="cta" href="https://www.amazon.com/dp/B000V6YLNA?tag=scenelabs-20" rel="sponsored nofollow noopener noreferrer" target="_blank">Take this <span aria-hidden="true">→</span><span class="sr"> : Bar Keepers Friend Superior Cookware Cleanser &amp; Polish, 12 oz on Amazon.com (affiliate link, opens in a new tab)</span></a>
+    <a class="cta" href="https://www.amazon.com/dp/B000V6YLNA?tag=scenelabs-20" rel="sponsored nofollow noopener noreferrer" target="_blank">Take this <span aria-hidden="true">→</span><span class="sr"> : Bar Keepers Friend Superior Cookware Cleanser & Polish, 12 oz on Amazon.com (affiliate link, opens in a new tab)</span></a>
     <p class="src">Amazon.com · affiliate link</p>
   </div>
 </li>
@@ -857,7 +866,7 @@ html[data-theme=light] :is(h1 span,.part-no,.scene-no,.brand em,.scene-tag span)
   <header class="scene-head">
     <p class="scene-no">SCENE 04</p>
     <h3 class="scene-title" id="h-tools">Tools we make ads with</h3>
-    <p class="scene-tag">What we build AI ad films with <span aria-hidden="true">•</span> AI &amp; editing tools · worldwide</p>
+    <p class="scene-tag">What we build AI ad films with <span aria-hidden="true">•</span> AI & editing tools · worldwide</p>
     <p class="scene-blurb">The software side of our talking-object ads: cutting, clipping, scripting and the site that shows it off.</p>
   </header>
   <p class="swipe" aria-hidden="true">Swipe the shelf →</p>
@@ -984,7 +993,7 @@ html[data-theme=light] :is(h1 span,.part-no,.scene-no,.brand em,.scene-tag span)
 <li class="bslate"><div class="sticks" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><p class="bname">OpusClip</p><p class="bsub">Creator program</p><p class="brole">Affiliate partner</p></li>
 <li class="bslate"><div class="sticks" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><p class="bname">Pictory</p><p class="bsub">Creator program</p><p class="brole">Affiliate partner</p></li>
 <li class="bslate"><div class="sticks" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><p class="bname">quso.ai</p><p class="bsub">Creator program</p><p class="brole">Affiliate partner</p></li>
-<li class="bslate"><div class="sticks" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><p class="bname">Amazon.com &amp; Amazon.ae</p><p class="bsub">Associates</p><p class="brole">Affiliate partner</p></li>
+<li class="bslate"><div class="sticks" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><p class="bname">Amazon.com & Amazon.ae</p><p class="bsub">Associates</p><p class="brole">Affiliate partner</p></li>
       <li class="bslate you"><div class="sticks" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><p class="bname">Your brand</p><p class="bsub">Scene 01 · Take 01</p><p class="brole">Next on set</p></li>
     </ul>
     <div class="book">
@@ -1003,12 +1012,16 @@ html[data-theme=light] :is(h1 span,.part-no,.scene-no,.brand em,.scene-tag span)
   </section>
 </main>
 <footer class="legal">
+  <div class="footer-contact">
+    <a class="btn whatsapp" href="https://wa.me/971502701314?text=Hi%20SceneLabs%2C%20I%20saw%20your%20picks%20page%20and%20I%27d%20like%20an%20AI%20ad%20video%20for%20my%20brand." target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.435 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg> WhatsApp us</a>
+  </div>
   <h2>Disclosure</h2>
   <p>Some links on this page are affiliate links. If you buy through them, SceneLabs may earn a commission at no extra cost to you. We only list products and tools we use or would recommend.</p>
   <p><strong>As an Amazon Associate I earn from qualifying purchases.</strong> This applies to links to Amazon.com and Amazon.ae.</p>
   <p>Product images load directly from the retailers' and brands' own servers. Prices and availability change, so check the live price on the store page before you buy. Certain content on this page comes from Amazon. It is provided "as is" and may change or be removed at any time.</p>
   <p class="small">Links checked 29 Nov 2026. © 2026 SceneLabs.</p>
 </footer>
+<a class="wa-float" href="https://wa.me/971502701314?text=Hi%20SceneLabs%2C%20I%20saw%20your%20picks%20page%20and%20I%27d%20like%20an%20AI%20ad%20video%20for%20my%20brand." target="_blank" rel="noopener noreferrer" aria-label="WhatsApp us"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.435 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg><span class="sr">WhatsApp us</span></a>
 <script>(function(){
   var root=document.documentElement,btn=document.getElementById('theme');
   function cur(){var t=root.dataset.theme;if(t==='light'||t==='dark')return t;return matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';}
