@@ -40,6 +40,78 @@
      ar:'مخلوقٌ ثلاثي الأبعاد يتجول في وسط دبي ويتوقف أسفل لوحةٍ إعلانية ضخمة.'}
   ];
 
+
+  /* ---------- Arabic channel copy (same order as CH) ---------- */
+  const CH_AR = [
+    {t:'شريط أعمال SceneLabs 2026', s:'الشريط التعريفي', cat:'شريط تعريفي · 61 ثانية من أفضل لقطاتي',
+     desc:'أحد عشر مقطعًا قصيرًا من قنوات هذا الدليل: إعلانات قصصية ثلاثية الأبعاد، وإعلانات طعام، وشخصية ناطقة، وفيديو توضيحي، وحلقة أطفال. كل مقطع يحتفظ بصوته الأصلي.'},
+    {t:'كرسي الجدّ', s:'إعلان قصصي ثلاثي الأبعاد', cat:'إعلان فيديو بالذكاء الاصطناعي · قصة ثلاثية الأبعاد بأسلوب بيكسار · تصميم داخلي',
+     desc:'منذ رحيل الجدّ لم تعد الجدّة قادرة على دخول غرفته، فيحتفظ المصمّم بكرسيّه القديم ويبني الغرفة كلّها حوله. قصة ثلاثية الأبعاد مؤثّرة تبيع شعورًا، لا قائمة مزايا.'},
+    {t:'إنقاذ الجرو', s:'إعلان شخصية ثلاثية الأبعاد', cat:'إعلان فيديو بالذكاء الاصطناعي · شخصية ثلاثية الأبعاد · العناية بالحيوانات الأليفة',
+     desc:'جروٌ ذهبي غارق في الوحل تلتقطه شاحنة عناية متنقّلة فيخرج منها ناعم الفرو. قصة مرحة عن «قبل وبعد» بمواقف بصرية سريعة ونهاية دافئة.'},
+    {t:'عالم لينا للّعب', s:'إعلان قصصي مرسوم', cat:'فيديو قصصي بالذكاء الاصطناعي · رسوم متحركة مرسومة · مركز ألعاب للأطفال',
+     desc:'لينا بلا أصدقاء منذ انتقالها إلى دبي، حتى يمنحها يومٌ في عالم ألعاب داخلي، فيه جدار تسلّق على شكل برج خليفة، صديقةً مقرّبة.'},
+    {t:'بلا طاقم تصوير', s:'إعلان قصصي مرسوم', cat:'فيديو قصصي بالذكاء الاصطناعي · رسوم متحركة مرسومة',
+     desc:'عمر يعيد افتتاح مقهى والده الراحل ويحلم بإعلانٍ يليق به، لكن طاقم التصوير والتصاريح والتصوير في الحرّ أكبر من طاقته، حتى ينقل الذكاء الاصطناعي قصته إلى الشاشة.'},
+    {t:'العودة إلى الوطن', s:'إعلان قصصي لليوم الوطني', cat:'إعلان فيديو بالذكاء الاصطناعي · قصة موسمية · العناية بالبشرة',
+     desc:'تقضي شابة أول يوم وطني لها على بُعد 4,000 ميل من الوطن، فيصلها من جدّتها في دبي صابون حليب النوق، وفي الثاني من ديسمبر تعود إلى الوطن.'},
+    {t:'جباب وكرك', s:'إعلان طعام بلغتين', cat:'إعلان فيديو بالذكاء الاصطناعي · طعام · عربي وإنجليزي',
+     desc:'حمد منهك تمامًا في السادسة و45 دقيقة صباحًا، حتى يوقظه جباب بالجبن على الصاج وكرك يُسكب من الدلّة.'},
+    {t:'لقيمات', s:'إعلان طعام سينمائي', cat:'إعلان فيديو بالذكاء الاصطناعي · لقطات طعام واقعية',
+     desc:'لقيمات ذهبية في وعاء نحاسي يُسكب عليها دبس التمر ببطء: لقطات قريبة جدًا يعلوها البخار والسمسم.'},
+    {t:'شخصية ناطقة', s:'إعلان شخصية بمزامنة الشفاه', cat:'تحريك شخصيات ثلاثية الأبعاد · مزامنة الشفاه',
+     desc:'شابة ثلاثية الأبعاد بأسلوب بيكسار تتحدّث مباشرة إلى الكاميرا بمزامنة الشفاه، ثم ينتقل الإعلان إلى عشاء مع الأصدقاء. صُمّم لتطبيق ادّخار خيالي ليُظهر الصوت ومزامنة الشفاه والبطاقة الختامية.'},
+    {t:'نجدة الكلى 911', s:'فيديو توضيحي بأشياء ناطقة', cat:'فيديو توضيحي · أشياء ناطقة',
+     desc:'كليتان قلقتان وكوب ماء نصف فارغ يشرحون، في خطوتين بسيطتين، لماذا يهمّ شرب الماء على مدار اليوم. من سلسلتي الخاصة على منصّات التواصل.'},
+    {t:'ليو وميا: المفاجأة العملاقة', s:'حلقة أطفال ثلاثية الأبعاد', cat:'قصة كرتونية ثلاثية الأبعاد بأسلوب بيكسار · مقتطف',
+     desc:'أول 50 ثانية من حلقة أطفال أصلية ثلاثية الأبعاد: يفتح ليو وميا صندوقًا سحريًا في الحديقة فتقفز منه كرة حمراء عملاقة.'},
+    {t:'شوهِد في وسط دبي', s:'شخصية ورسوم متحركة', cat:'إعلان فيديو بالذكاء الاصطناعي · ترويج ذاتي',
+     desc:'مخلوق ثلاثي الأبعاد كثيف الفرو يتجوّل في وسط دبي ويتوقّف أسفل لوحة إعلانية ضخمة: «علامتك التجارية قد تكون هنا قريبًا».'}
+  ];
+  const LABEL_AR = {'Concept ad / Spec work':'إعلان مفاهيمي / عمل تجريبي', 'Sample ad · fictional brand':'إعلان نموذجي · علامة خيالية',
+    'Original series':'سلسلة أصلية', 'Original kids series':'سلسلة أطفال أصلية', 'Self-promo':'ترويج ذاتي'};
+
+  /* ---------- UI strings (Arabic; English is read from the HTML) ---------- */
+  const UI_AR = {
+    title:'SceneLabs | غرفة العرض - إعلانات فيديو بالذكاء الاصطناعي وقصص ثلاثية الأبعاد بأسلوب بيكسار',
+    brandAria:'الصفحة الرئيسية لـ SceneLabs', onair:'يُعرض الآن',
+    eyebrow:'غرفة العرض الخاصة بعائشة اليماحي',
+    heroLine:'إعلانات فيديو بالذكاء الاصطناعي وقصص ثلاثية الأبعاد بأسلوب بيكسار',
+    heroIntro:'أنا عائشة. أكتب كل لقطة وأولّدها وأحرّرها بنفسي، من أول فكرة للقصة حتى المونتاج النهائي، لتحصل علامتك التجارية على إعلان سينمائي من دون طاقم تصوير. أمسك جهاز التحكّم وتنقّل بين أعمالي.',
+    stageAria:'غرفة العرض', videoAria:'فيديو من أعمالي', ch:'قناة', tapSound:'اضغط لتشغيل الصوت', press:'اضغط', tuneIn:'للمشاهدة',
+    remoteAria:'جهاز التحكّم بالتلفاز', power:'تشغيل / إيقاف', muteAria:'كتم الصوت أو تشغيله', volume:'مستوى الصوت',
+    volUp:'رفع الصوت / إلغاء الكتم', vol:'صوت', volDn:'خفض الصوت / كتم', playPause:'تشغيل أو إيقاف مؤقّت', ok:'تشغيل',
+    channel:'القناة', chUp:'القناة التالية', chDn:'القناة السابقة',
+    guideAria:'القائمة / الدليل: كل الفيديوهات', guideKey:'الدليل', infoAria:'عرض معلومات الفيديو', infoKey:'معلومات',
+    waAria:'راسلني على واتساب', wa:'واتساب', mailAria:'راسلني عبر البريد الإلكتروني', email:'البريد',
+    ig:'إنستغرام', tt:'تيك توك', yt:'يوتيوب', remoteSmall:'فيديو بالذكاء الاصطناعي · القنوات 01–12',
+    hint:'استخدم جهاز التحكّم أو لوحة المفاتيح: ← → للتنقّل بين القنوات، <kbd>M</kbd> للصوت، <kbd>G</kbd> للدليل',
+    makeTitle:'ماذا <em>أصنع</em>',
+    c1t:'إعلانات فيديو بالذكاء الاصطناعي', c1p:'إعلانات قصيرة تخطف الانتباه لريلز وتيك توك وشورتس: بداية قصصية تشدّ المشاهد، ولقطات بطولية للمنتج، ونصوص على الشاشة، وتعليق صوتي بالعربية أو الإنجليزية.',
+    c2t:'قصص ثلاثية الأبعاد بأسلوب بيكسار', c2p:'فيديوهات قصصية دافئة ثلاثية الأبعاد تقودها الشخصيات وتبيع شعورًا: لحظات عائلية، وحلقات للأطفال، وشخصيات متكرّرة تحافظ على ملامحها في كل حلقة.',
+    c3t:'فيديوهات توضيحية ومحتوى للتواصل', c3p:'فيديوهات توضيحية بأشياء ناطقة، وشخصيات بمزامنة الشفاه، وتصاميم لمنصّات التواصل توصل الفكرة في ثوانٍ.',
+    makeNote:'القنوات من 2 إلى 8 إعلانات مفاهيمية (أعمال تجريبية) صنعتها بمبادرة منّي لأُظهر ما يمكن تحقيقه، وليست أعمالًا بتكليف من عملاء.',
+    contactEyebrow:'قد تظهر علامتك التجارية على هذه الشاشة قريبًا', contactTitle:'لنصنع <em>إعلانك</em>.',
+    waBtn:'واتساب <bdi dir="ltr">+971 50 270 1314</bdi>',
+    foot1:'© 2026 عائشة اليماحي · SceneLabs', foot2:'جميع المرئيات مولّدة بالذكاء الاصطناعي ومن تحريري. الإعلانات المفاهيمية أعمال تجريبية.',
+    pillAria:'تواصل سريع', guidePill:'الدليل', guideKicker:'SceneLabs TV · دليل البرامج', guideTitle:'ماذا يُعرض <em>الليلة</em>',
+    closeGuide:'إغلاق الدليل',
+    /* dynamic */
+    chFull:'القناة', noSignal:'لا إشارة على القناة ', mute:'كتم', volBars:'صوت ▮▮▮▮▮▮▮▮▯▯', volMax:'صوت ▮▮▮▮▮▮▮▮▮▮',
+    play:'▶ تشغيل', pause:'❚❚ إيقاف مؤقّت', onNow:'يُعرض الآن'
+  };
+  const UI_EN = {title:document.title, chFull:'CH', noSignal:'No signal on CH ', mute:'MUTE', volBars:'VOL ▮▮▮▮▮▮▮▮▯▯', volMax:'VOL ▮▮▮▮▮▮▮▮▮▮',
+    play:'▶ PLAY', pause:'❚❚ PAUSE', onNow:'ON NOW'};
+  document.querySelectorAll('[data-i18n]').forEach(el => { UI_EN[el.dataset.i18n] ??= el.innerHTML; });
+  document.querySelectorAll('[data-i18n-aria]').forEach(el => { UI_EN['aria:' + el.dataset.i18nAria] ??= el.getAttribute('aria-label'); });
+  let lang = document.documentElement.lang === 'ar' ? 'ar' : 'en';
+  const T = k => (lang === 'ar' ? UI_AR[k] : UI_EN[k]) ?? UI_EN[k] ?? k;
+  const L = (c, k) => {
+    if (lang !== 'ar') return c[k];
+    if (k === 'label') return LABEL_AR[c.label] ?? c.label;
+    return CH_AR[CH.indexOf(c)]?.[k] ?? c[k];
+  };
+
   const $ = s => document.querySelector(s);
   const screen = $('#screen'), video = $('#video'), still = $('#still'), backdrop = $('#backdrop'), ambient = $('#ambient');
   const osd = $('#osd'), osdNum = $('#osdNum'), osdTitle = $('#osdTitle'), osdVol = $('#osdVol');
@@ -91,10 +163,10 @@
 
   /* ---------- OSD ---------- */
   function showOSD(c, i) {
-    osdNum.textContent = pad(i + 1); osdTitle.textContent = c.t;
+    osdNum.textContent = pad(i + 1); osdTitle.textContent = L(c, 't');
     osd.classList.add('show'); clearTimeout(osdTimer);
     osdTimer = setTimeout(() => osd.classList.remove('show'), 3200);
-    lowerTag.textContent = c.s; lowerLabel.textContent = c.label;
+    lowerTag.textContent = L(c, 's'); lowerLabel.textContent = L(c, 'label');
     lower.classList.add('show'); clearTimeout(lowerTimer);
     lowerTimer = setTimeout(() => { if (!c.label) lower.classList.remove('show'); }, 5000);
   }
@@ -103,9 +175,9 @@
     volTimer = setTimeout(() => osdVol.classList.remove('show'), 1600);
   }
   function updateInfo(c, i) {
-    $('#npCh').textContent = 'CH ' + pad(i + 1); $('#npDur').textContent = c.dur;
-    $('#npLabel').textContent = c.label; $('#npTitle').textContent = c.t; $('#npCat').textContent = c.cat;
-    $('#npDesc').textContent = c.desc; $('#npAr').textContent = c.ar; $('#pillCh').textContent = 'CH ' + pad(i + 1);
+    $('#npCh').textContent = T('chFull') + ' ' + pad(i + 1); $('#npDur').textContent = c.dur;
+    $('#npLabel').textContent = L(c, 'label'); $('#npTitle').textContent = L(c, 't'); $('#npCat').textContent = L(c, 'cat');
+    $('#npDesc').textContent = L(c, 'desc'); $('#npAr').textContent = lang === 'ar' ? '' : c.ar; $('#pillCh').textContent = T('chFull') + ' ' + pad(i + 1);
     np.classList.remove('swap'); void np.offsetWidth; np.classList.add('swap');
     [...grid.children].forEach((li, k) => li.firstElementChild.classList.toggle('current', k === i));
   }
@@ -121,7 +193,7 @@
       ambient.style.backgroundImage = `url(${frame(c)})`;
       if (c.img) {
         video.pause(); video.removeAttribute('src'); video.load(); video.hidden = true;
-        still.src = frame(c); still.alt = c.t; still.hidden = false; progress.style.width = '0';
+        still.src = frame(c); still.alt = L(c, 't'); still.hidden = false; progress.style.width = '0';
         sampleColor(still);
       } else {
         still.hidden = true; video.hidden = false;
@@ -163,7 +235,7 @@
     muted = m; video.muted = m;
     muteBtn.classList.toggle('on', !m);
     unmuteChip.classList.toggle('hide', !m);
-    showVol(m ? 'MUTE' : 'VOL ▮▮▮▮▮▮▮▮▯▯');
+    showVol(m ? T('mute') : T('volBars'));
     if (!m) { try { ac().resume(); } catch (e) {} if (on && video.paused && !video.hidden && !userPaused) video.play().catch(() => {}); }
   }
 
@@ -192,19 +264,26 @@
     const li = document.createElement('li');
     const spec = c.label === SPEC;
     li.innerHTML = `<button class="gitem" type="button" data-i="${i}">
-      <span class="gitem__thumb"><img loading="lazy" decoding="async" src="${thumb(c)}" alt=""><span class="gitem__ch">CH ${pad(i + 1)}</span></span>
+      <span class="gitem__thumb"><img loading="lazy" decoding="async" src="${thumb(c)}" alt=""><span class="gitem__ch">${pad(i + 1)}</span></span>
       <span><span class="gitem__t"></span><span class="gitem__c"></span>${c.label ? `<span class="gitem__l ${spec ? '' : 'alt'}"></span>` : ''}</span></button>`;
-    li.querySelector('.gitem__t').textContent = c.t;
-    li.querySelector('.gitem__c').textContent = `${c.s} · ${c.dur}`;
-    if (c.label) li.querySelector('.gitem__l').textContent = c.label;
     grid.appendChild(li);
   });
+  function fillGuide() {
+    CH.forEach((c, i) => {
+      const li = grid.children[i];
+      li.querySelector('.gitem__ch').textContent = (lang === 'ar' ? 'قناة' : 'CH') + ' ' + pad(i + 1);
+      li.querySelector('.gitem__t').textContent = L(c, 't');
+      li.querySelector('.gitem__c').textContent = `${L(c, 's')} · ${c.dur}`;
+      if (c.label) li.querySelector('.gitem__l').textContent = L(c, 'label');
+    });
+  }
+  fillGuide();
   let lastFocus;
   function openGuide() {
     lastFocus = document.activeElement;
     [...grid.querySelectorAll('.gitem__now')].forEach(n => n.remove());
     const cur = grid.children[idx]?.querySelector('.gitem__thumb');
-    if (cur && on) cur.insertAdjacentHTML('beforeend', '<span class="gitem__now">ON NOW</span>');
+    if (cur && on) cur.insertAdjacentHTML('beforeend', `<span class="gitem__now">${T('onNow')}</span>`);
     const d = new Date(); $('#guideClock').textContent = pad(d.getHours()) + ':' + pad(d.getMinutes());
     guide.hidden = false; requestAnimationFrame(() => guide.classList.add('open'));
     setTimeout(() => (grid.children[idx]?.firstElementChild || $('#guideClose')).focus({preventScroll: true}), 60);
@@ -231,13 +310,13 @@
     next: () => on ? next() : powerOn(),
     prev: () => on ? prev() : powerOn(),
     mute: () => setMuted(!muted),
-    volup: () => muted ? setMuted(false) : showVol('VOL ▮▮▮▮▮▮▮▮▮▮'),
-    voldown: () => muted ? showVol('MUTE') : setMuted(true),
+    volup: () => muted ? setMuted(false) : showVol(T('volMax')),
+    voldown: () => muted ? showVol(T('mute')) : setMuted(true),
     ok: () => {
       if (!on) return powerOn();
       if (video.hidden) return showOSD(CH[idx], idx);
-      if (video.paused) { userPaused = false; video.play().catch(() => {}); showVol('▶ PLAY'); }
-      else { userPaused = true; video.pause(); showVol('❚❚ PAUSE'); }
+      if (video.paused) { userPaused = false; video.play().catch(() => {}); showVol(T('play')); }
+      else { userPaused = true; video.pause(); showVol(T('pause')); }
     },
     guide: () => guide.hidden ? openGuide() : closeGuide(),
     info: () => { if (on) showOSD(CH[idx], idx); np.scrollIntoView({behavior: 'smooth', block: 'center'}); }
@@ -246,7 +325,7 @@
     if (!on) powerOn();
     numBuf += n; clearTimeout(numTimer);
     osdNum.textContent = numBuf.padEnd(2, '-'); osdTitle.textContent = ''; osd.classList.add('show');
-    const go = () => { const v = parseInt(numBuf, 10); numBuf = ''; if (v >= 1 && v <= CH.length) load(v - 1); else { osdNum.textContent = pad(idx + 1); osdTitle.textContent = 'No signal on CH ' + v; setTimeout(() => showOSD(CH[idx], idx), 1200); } };
+    const go = () => { const v = parseInt(numBuf, 10); numBuf = ''; if (v >= 1 && v <= CH.length) load(v - 1); else { osdNum.textContent = pad(idx + 1); osdTitle.textContent = T('noSignal') + v; setTimeout(() => showOSD(CH[idx], idx), 1200); } };
     if (numBuf.length >= 2 || parseInt(numBuf + '0', 10) > CH.length) go(); else numTimer = setTimeout(go, 1100);
   }
   document.addEventListener('click', e => {
@@ -297,7 +376,26 @@
   const onScroll = () => topEl.classList.toggle('scrolled', scrollY > 24);
   addEventListener('scroll', onScroll, {passive: true}); onScroll();
 
+  /* ---------- language (EN / AR) ---------- */
+  function setLang(l, save) {
+    lang = l === 'ar' ? 'ar' : 'en';
+    const html = document.documentElement;
+    html.lang = lang; html.dir = lang === 'ar' ? 'rtl' : 'ltr';
+    document.title = T('title');
+    document.querySelectorAll('[data-i18n]').forEach(el => { el.innerHTML = T(el.dataset.i18n); });
+    document.querySelectorAll('[data-i18n-aria]').forEach(el => { const k = el.dataset.i18nAria; el.setAttribute('aria-label', lang === 'ar' ? (UI_AR[k] ?? UI_EN['aria:' + k]) : UI_EN['aria:' + k]); });
+    document.querySelectorAll('.lang__btn').forEach(b => { const a = b.dataset.lang === lang; b.classList.toggle('on', a); b.setAttribute('aria-pressed', a); });
+    updateInfo(CH[idx], idx); fillGuide();
+    if (on) { osdNum.textContent = pad(idx + 1); osdTitle.textContent = L(CH[idx], 't'); lowerTag.textContent = L(CH[idx], 's'); lowerLabel.textContent = L(CH[idx], 'label'); if (!still.hidden) still.alt = L(CH[idx], 't'); }
+    if (save) {
+      try { localStorage.setItem('sl_lang', lang); } catch (e) {}
+      try { const u = new URL(location.href); if (lang === 'ar') u.searchParams.set('lang', 'ar'); else u.searchParams.delete('lang'); history.replaceState(null, '', u); } catch (e) {}
+    }
+  }
+  document.querySelectorAll('.lang__btn').forEach(b => b.addEventListener('click', () => { if (b.dataset.lang !== lang) setLang(b.dataset.lang, true); }));
+
   /* boot: first paint shows info, then CRT-on */
+  setLang(lang, false);
   updateInfo(CH[0], 0);
   backdrop.style.backgroundImage = `url(${frame(CH[0])})`;
   ambient.style.backgroundImage = `url(${frame(CH[0])})`;
