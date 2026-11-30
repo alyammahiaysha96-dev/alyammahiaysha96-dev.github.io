@@ -3,174 +3,558 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Paycheck Planner Co. | Digital Planners &amp; Printables</title>
-<meta name="description" content="Printable budget, Christmas, debt payoff, study and Ramadan planners from Paycheck Planner Co. Instant downloads, print at home. Black Friday: 30% off shop products Nov 20–Dec 3.">
-<meta name="theme-color" content="#651538">
+<title>The Vault | Paycheck Planner Co. Digital Planners & Printables</title>
+<meta name="description" content="Step inside the vault: printable budget, Christmas, debt payoff, study and Ramadan planners from Paycheck Planner Co. Instant downloads, print at home. Black Friday: 30% off applies automatically at checkout until Dec 3.">
+<meta name="theme-color" content="#1a0710">
 <link rel="canonical" href="https://alyammahiaysha96-dev.github.io/links/">
 <link rel="icon" href="img/favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="img/icon-32.png">
 <link rel="apple-touch-icon" sizes="180x180" href="img/icon-180.png">
+<link rel="preconnect" href="https://ycu9g1-xy.myshopify.com" crossorigin>
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Paycheck Planner Co.">
-<meta property="og:title" content="Paycheck Planner Co. | Digital Planners &amp; Printables">
-<meta property="og:description" content="Instant downloads. Print at home. Black Friday: 30% off shop products Nov 20–Dec 3.">
+<meta property="og:title" content="The Vault | Paycheck Planner Co.">
+<meta property="og:description" content="Unlock the vault: budget, debt payoff, savings and holiday planners. Instant downloads. Black Friday 30% off until Dec 3.">
 <meta property="og:url" content="https://alyammahiaysha96-dev.github.io/links/">
 <meta property="og:image" content="https://alyammahiaysha96-dev.github.io/links/img/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Paycheck Planner Co. | Digital Planners &amp; Printables">
-<meta name="twitter:description" content="Instant downloads. Print at home. Black Friday 30% off Nov 20–Dec 3.">
+<meta name="twitter:title" content="The Vault | Paycheck Planner Co.">
+<meta name="twitter:description" content="Unlock the vault: budget, debt payoff, savings and holiday planners. Black Friday 30% off until Dec 3.">
 <meta name="twitter:image" content="https://alyammahiaysha96-dev.github.io/links/img/og.jpg">
 <meta name="robots" content="index, follow">
 <style>
-:root{--b:#651538;--b2:#4a0f29;--cream:#FBF6EE;--card:#fffaf4;--ink:#2b1a20;--muted:#7a5d66;--gold:#C9A45C}
+:root{
+  --night:#12050b;--velvet:#4a0f29;--velvet2:#2a0716;--wine:#651538;
+  --gold:#d9b46a;--gold2:#f6e2a8;--gold3:#9c7430;--cream:#fbf6ee;--ink:#2b1a20;
+  --serif:"Bodoni 72","Didot","Bodoni MT","Playfair Display",Georgia,"Times New Roman",serif;
+  --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  --goldgrad:linear-gradient(135deg,#8a6424 0%,#f6e2a8 22%,#c99a48 45%,#fff0c4 62%,#a47a32 82%,#e7c77e 100%);
+}
 *{box-sizing:border-box;margin:0;padding:0}
-html{-webkit-text-size-adjust:100%}
-body{background:var(--cream);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.4;min-height:100vh}
-.wrap{max-width:480px;margin:0 auto;padding:0 16px 40px}
-header{background:var(--b);color:var(--cream);text-align:center;padding:32px 20px 28px;border-radius:0 0 28px 28px;margin:0 -16px 18px}
-header img{width:84px;height:84px;border-radius:50%;border:3px solid var(--cream);display:block;margin:0 auto 14px;background:var(--b)}
-h1{font-family:Georgia,"Times New Roman",serif;font-size:26px;font-weight:700;letter-spacing:.2px}
-header p{margin-top:6px;font-size:15px;opacity:.9}
-.banner{display:none;text-align:center;background:var(--gold);color:var(--b2);font-weight:800;font-size:14px;letter-spacing:.2px;padding:10px 14px;border-radius:14px;margin:0 0 18px}
+html{-webkit-text-size-adjust:100%;background:var(--night)}
+body{color:var(--cream);font-family:var(--sans);line-height:1.4;min-height:100vh;overflow-x:hidden;
+  background:
+    radial-gradient(120% 60% at 50% -10%,rgba(255,214,140,.28),transparent 60%),
+    repeating-linear-gradient(90deg,rgba(255,255,255,.018) 0 2px,transparent 2px 7px),
+    linear-gradient(180deg,#3a0a1f 0%,#250613 45%,#14050b 100%);
+  background-attachment:fixed;padding-bottom:130px}
+body.locked{overflow:hidden}
+a{color:inherit}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* ---------- ambient layers ---------- */
+#dust{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:1}
+.beams{position:fixed;inset:0;pointer-events:none;z-index:0;overflow:hidden}
+.beams i{position:absolute;top:-20%;width:34vw;max-width:260px;height:150%;
+  background:linear-gradient(180deg,rgba(255,221,150,.20),rgba(255,221,150,.05) 55%,transparent 80%);
+  filter:blur(18px);transform-origin:top center;animation:beam 9s ease-in-out infinite alternate}
+.beams i:nth-child(1){left:6%;transform:rotate(18deg)}
+.beams i:nth-child(2){left:40%;transform:rotate(4deg);animation-delay:-3s;opacity:.8}
+.beams i:nth-child(3){right:2%;transform:rotate(-16deg);animation-delay:-6s}
+@keyframes beam{from{opacity:.55}to{opacity:1}}
+
+/* ---------- sound toggle ---------- */
+#snd{position:fixed;top:max(12px,env(safe-area-inset-top));right:12px;z-index:60;width:48px;height:48px;border-radius:50%;
+  background:var(--goldgrad);box-shadow:0 0 0 2px rgba(0,0,0,.35),0 6px 18px rgba(0,0,0,.45),inset 0 1px 2px rgba(255,255,255,.7);
+  display:grid;place-items:center}
+#snd svg{width:24px;height:24px;fill:#3a0a1f}
+#snd[data-label=""]::after{display:none}
+#snd .on{display:none}#snd[aria-pressed="true"] .on{display:block}#snd[aria-pressed="true"] .off{display:none}
+#snd::after{content:attr(data-label);position:absolute;right:56px;white-space:nowrap;font-size:12px;font-weight:700;letter-spacing:.5px;
+  color:var(--gold2);background:rgba(18,5,11,.75);padding:5px 9px;border-radius:999px;border:1px solid rgba(217,180,106,.45)}
+
+/* ---------- intro / vault door ---------- */
+#intro{position:fixed;inset:0;z-index:50;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:24px;
+  background:
+    radial-gradient(70% 50% at 50% 46%,rgba(255,205,120,.22),transparent 70%),
+    repeating-linear-gradient(90deg,rgba(255,255,255,.03) 0 2px,transparent 2px 8px),
+    linear-gradient(180deg,#3d0b21 0%,#24060f 55%,#12050b 100%);
+  transition:opacity .7s ease}
+#intro::before{content:"";position:absolute;left:0;right:0;bottom:0;height:12%;pointer-events:none;
+  background:
+    linear-gradient(28deg,transparent 45%,rgba(120,96,70,.5) 46%,transparent 47.5%),
+    linear-gradient(150deg,transparent 62%,rgba(120,96,70,.4) 63%,transparent 64%),
+    linear-gradient(180deg,#e9e1d3,#cbbfa9 60%,#9d8f78);
+  box-shadow:0 -2px 0 #d9b46a,0 -40px 60px rgba(0,0,0,.4) inset;opacity:.9}
+#intro.gone{opacity:0;pointer-events:none}
+.plaque{position:relative;text-align:center;color:#3a0a1f;font-family:var(--serif);z-index:2}
+.plaque small{display:block;font-family:var(--sans);font-size:11px;letter-spacing:4px;text-transform:uppercase;color:var(--gold);font-weight:700}
+.plaque b{display:block;font-size:clamp(26px,7vw,40px);font-weight:700;letter-spacing:1px;
+  background:var(--goldgrad);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 2px 6px rgba(0,0,0,.6))}
+.stage{position:relative;width:min(78vw,400px);aspect-ratio:1;perspective:1400px;z-index:2}
+.spill{position:absolute;inset:-12%;border-radius:50%;
+  background:radial-gradient(circle,rgba(255,236,180,1) 0%,rgba(255,200,110,.85) 30%,rgba(255,170,60,.25) 58%,transparent 72%);
+  opacity:0;transform:scale(.6);transition:opacity 1.4s ease,transform 1.8s cubic-bezier(.2,.7,.2,1)}
+.frame{position:absolute;inset:-6%;border-radius:50%;
+  background:conic-gradient(from 10deg,#5c4320,#e8cf8e,#7a5a26,#f8e7b4,#6b4d21,#d9b46a,#5c4320);
+  box-shadow:0 30px 60px rgba(0,0,0,.55),inset 0 0 0 6px rgba(0,0,0,.25)}
+.hole{position:absolute;inset:-1%;border-radius:50%;background:radial-gradient(circle,#ffe7b0 0%,#c98a35 45%,#3a1a06 75%);overflow:hidden}
+.door{position:absolute;inset:0;border-radius:50%;transform-origin:2% 50%;transform-style:preserve-3d;
+  transition:transform 1.7s cubic-bezier(.55,.05,.25,1)}
+.face{position:absolute;inset:0;border-radius:50%;
+  background:
+    radial-gradient(circle at 50% 50%,transparent 0 33%,rgba(0,0,0,.35) 33.4%,transparent 34.5%),
+    radial-gradient(circle at 50% 50%,transparent 0 60%,rgba(0,0,0,.4) 60.5%,rgba(255,255,255,.15) 61.5%,transparent 62.5%),
+    repeating-conic-gradient(from 0deg,rgba(255,255,255,.06) 0 2deg,rgba(0,0,0,.05) 2deg 4deg),
+    radial-gradient(circle at 35% 30%,#f4ecd9 0%,#bfae8c 35%,#7d6a48 70%,#4a3c26 100%);
+  box-shadow:inset 0 0 0 10px rgba(80,60,30,.6),inset 0 0 40px rgba(0,0,0,.6)}
+.bolt{position:absolute;left:50%;top:50%;width:7%;height:14%;margin:-7% 0 0 -3.5%;
+  transform:rotate(var(--a)) translateY(-310%);}
+.bolt::before{content:"";position:absolute;inset:0;border-radius:40%;background:var(--goldgrad);box-shadow:0 2px 4px rgba(0,0,0,.5);
+  transition:transform .35s cubic-bezier(.6,0,.3,1)}
+.door.unbolted .bolt::before{transform:translateY(55%) scaleY(.6)}
+.wheel{position:absolute;inset:26%;border-radius:50%;transition:transform 1.15s cubic-bezier(.45,0,.2,1)}
+.wheel i{position:absolute;left:50%;top:-6%;width:9%;height:112%;margin-left:-4.5%;border-radius:999px;background:var(--goldgrad);
+  box-shadow:0 3px 6px rgba(0,0,0,.5);transform:rotate(var(--r))}
+.wheel i::before,.wheel i::after{content:"";position:absolute;left:-55%;width:210%;aspect-ratio:1;border-radius:50%;background:var(--goldgrad);box-shadow:0 2px 5px rgba(0,0,0,.5)}
+.wheel i::before{top:-6%}.wheel i::after{bottom:-6%}
+.hub{position:absolute;inset:34%;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff3cc,#c99a48 55%,#6d4a1c);box-shadow:0 4px 10px rgba(0,0,0,.6)}
+.hub::after{content:"$";position:absolute;inset:0;display:grid;place-items:center;font-family:var(--serif);font-weight:700;color:#5a3a10;font-size:clamp(18px,5vw,30px)}
+.door.spin .wheel{transform:rotate(-540deg)}
+.door.open{transform:rotateY(-108deg)}
+.stage.lit .spill{opacity:1;transform:scale(1.6)}
+.intro-actions{display:flex;flex-direction:column;align-items:center;gap:10px;z-index:2}
+.cta{font-family:var(--serif);font-weight:700;font-size:19px;letter-spacing:.6px;color:#2b0a17;padding:14px 30px;border-radius:999px;
+  background:var(--goldgrad);box-shadow:0 8px 22px rgba(60,20,0,.35),inset 0 1px 2px rgba(255,255,255,.7);min-height:50px}
+.skip{position:relative;z-index:3;font-size:13px;font-weight:700;color:var(--gold2);text-decoration:underline;padding:8px 12px;letter-spacing:.4px}
+.hint-sm{font-size:12px;color:#f1d7c4;letter-spacing:.3px}
+
+/* ---------- layout ---------- */
+.wrap{position:relative;z-index:2;max-width:1060px;margin:0 auto;padding:0 14px}
+header{text-align:center;padding:calc(28px + env(safe-area-inset-top)) 56px 8px}
+.logo{width:68px;height:68px;border-radius:50%;display:block;margin:0 auto 12px;border:2px solid transparent;
+  background:linear-gradient(#3a0a1f,#3a0a1f) padding-box,var(--goldgrad) border-box;box-shadow:0 0 24px rgba(246,226,168,.35)}
+.eyebrow{font-size:11px;letter-spacing:4px;text-transform:uppercase;color:var(--gold);font-weight:700}
+h1{font-family:var(--serif);font-size:clamp(30px,8vw,52px);font-weight:700;line-height:1.05;margin:6px 0 8px;
+  background:var(--goldgrad);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 2px 6px rgba(0,0,0,.5))}
+.lede{font-size:15px;color:#f1dcc7;max-width:420px;margin:0 auto}
+.banner{display:none;margin:16px auto 4px;max-width:520px;text-align:center;font-weight:800;font-size:13.5px;letter-spacing:.3px;color:#2b0a17;
+  padding:10px 14px;border-radius:12px;background:var(--goldgrad);box-shadow:0 6px 18px rgba(0,0,0,.35)}
 .banner.on{display:block}
-.list{display:flex;flex-direction:column}
-.sec-title{font-family:Georgia,"Times New Roman",serif;font-size:13px;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;color:var(--b);margin:18px 4px 10px}
-.sec{display:flex;flex-direction:column;gap:16px}
-.card{position:relative;display:flex;gap:14px;align-items:center;background:var(--card);border:1px solid #ecdcd0;border-radius:18px;padding:12px;box-shadow:0 2px 10px rgba(101,21,56,.08);text-decoration:none;color:inherit;transition:transform .15s}
-.card:active{transform:scale(.98)}
-.thumb{flex:0 0 108px;width:108px;height:128px;border-radius:12px;overflow:hidden;background:#f1e4da}
-.thumb img{width:100%;height:100%;object-fit:cover;display:block}
-.info{flex:1;min-width:0}
-.name{font-weight:700;font-size:16px;line-height:1.25}
-.sub{font-size:13px;color:var(--muted);margin-top:3px}
-.row{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:10px}
-.price{font-weight:800;font-size:18px;color:var(--b)}
-.was{font-weight:600;font-size:14px;color:var(--muted);text-decoration:line-through;margin-right:6px}
-.btn{display:inline-block;background:var(--b);color:#fff;font-weight:700;font-size:15px;padding:11px 18px;border-radius:999px;min-height:44px;white-space:nowrap}
-.badge{position:absolute;top:-8px;left:-6px;background:#c8102e;color:#fff;font-size:12px;font-weight:800;letter-spacing:.6px;padding:4px 10px;border-radius:999px;box-shadow:0 2px 6px rgba(0,0,0,.18)}
-.shop{display:block;text-align:center;margin-top:24px;padding:16px;border:2px solid var(--b);border-radius:16px;color:var(--b);font-weight:800;font-size:16px;text-decoration:none;background:transparent}
-.note{text-align:center;font-size:12.5px;color:var(--muted);margin-top:18px}
-footer{text-align:center;font-size:12px;color:var(--muted);margin-top:20px}
+.how{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin:14px 0 4px;font-size:12.5px;color:var(--gold2)}
+.how span{border:1px solid rgba(217,180,106,.4);background:rgba(18,5,11,.45);padding:6px 11px;border-radius:999px}
+
+/* ---------- shelves ---------- */
+.room{margin-top:18px}
+.shelf{position:relative;margin:26px 0 34px;padding:18px 12px 30px;border-radius:18px;
+  background:
+    radial-gradient(90% 70% at 50% 0%,rgba(255,215,140,.16),transparent 70%),
+    repeating-linear-gradient(90deg,rgba(255,255,255,.025) 0 1px,transparent 1px 5px),
+    linear-gradient(180deg,#5a1230,#3a0a1f 70%,#2a0716);
+  box-shadow:inset 0 0 0 1px rgba(217,180,106,.35),inset 0 10px 30px rgba(0,0,0,.45),0 18px 40px rgba(0,0,0,.45)}
+.shelf::after{content:"";position:absolute;left:-6px;right:-6px;bottom:-12px;height:24px;border-radius:6px;
+  background:
+    linear-gradient(28deg,transparent 40%,rgba(130,110,90,.35) 41%,transparent 43%),
+    linear-gradient(160deg,transparent 62%,rgba(130,110,90,.3) 63%,transparent 64.5%),
+    linear-gradient(180deg,#fbf6ee,#ddd2c0 55%,#a99a83);
+  box-shadow:0 10px 18px rgba(0,0,0,.55),inset 0 2px 0 #fff}
+.shelf h2{display:flex;align-items:center;justify-content:center;gap:10px;font-family:var(--serif);font-size:clamp(18px,4.6vw,24px);font-weight:700;color:var(--gold2);margin-bottom:4px;text-align:center}
+.shelf h2::before,.shelf h2::after{content:"";height:1px;flex:1;max-width:70px;background:linear-gradient(90deg,transparent,var(--gold))}
+.shelf h2::after{transform:scaleX(-1)}
+.shelf .tag{text-align:center;font-size:12px;color:#e9cfb8;letter-spacing:.4px;margin-bottom:14px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+@media(min-width:720px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(min-width:980px){.grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+
+.item{position:relative;display:block;width:100%;text-align:left;border-radius:14px;padding:9px 9px 11px;touch-action:manipulation;
+  -webkit-user-select:none;user-select:none;-webkit-touch-callout:none;
+  background:linear-gradient(180deg,#2a0716,#1c0510);
+  box-shadow:inset 0 0 0 1.5px rgba(217,180,106,.55),inset 0 0 18px rgba(0,0,0,.7),0 8px 18px rgba(0,0,0,.4);
+  transition:transform .25s ease,box-shadow .25s ease,opacity .2s}
+.item:focus-visible{outline:3px solid var(--gold2);outline-offset:3px}
+@media(hover:hover){.item:hover{transform:translateY(-4px);box-shadow:inset 0 0 0 1.5px var(--gold2),inset 0 0 18px rgba(0,0,0,.6),0 14px 28px rgba(0,0,0,.5),0 0 26px rgba(246,226,168,.22)}}
+.item.lifted{opacity:.28;transform:scale(.96)}
+.plate{position:absolute;top:-9px;left:50%;transform:translateX(-50%);z-index:3;font-family:var(--serif);font-size:10.5px;font-weight:700;letter-spacing:1.5px;color:#3a1a06;
+  padding:2px 10px;border-radius:4px;background:var(--goldgrad);box-shadow:0 2px 5px rgba(0,0,0,.5)}
+.velvet{display:block;position:relative;border-radius:9px;padding:7px;
+  background:radial-gradient(circle at 50% 35%,#8d2350,#5a1230 60%,#3a0a1f);box-shadow:inset 0 3px 10px rgba(0,0,0,.6)}
+.velvet img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover;border-radius:5px;background:#3a0a1f;
+  border:2px solid transparent;background-clip:padding-box;box-shadow:0 0 0 2px #c99a48,0 6px 14px rgba(0,0,0,.55);pointer-events:none}
+/* treasure styles */
+.k-bar .velvet::after{content:"";position:absolute;left:12%;right:12%;bottom:-8px;height:14px;border-radius:3px;
+  clip-path:polygon(8% 0,92% 0,100% 100%,0 100%);background:var(--goldgrad);box-shadow:0 3px 6px rgba(0,0,0,.6)}
+.k-ledger .velvet{border-left:9px solid #3a1a0a;background:radial-gradient(circle at 50% 35%,#7a2a20,#4e1612 60%,#2e0c09)}
+.k-ledger .velvet::before{content:"";position:absolute;left:-9px;top:22%;width:9px;height:10px;background:var(--goldgrad);box-shadow:0 28px 0 #c99a48,0 56px 0 #c99a48}
+.k-jewel .velvet{border-radius:14px 14px 9px 9px;box-shadow:inset 0 3px 10px rgba(0,0,0,.6),0 -5px 0 -1px #c99a48}
+.k-jewel .velvet::after{content:"";position:absolute;top:-11px;left:50%;width:14px;height:14px;margin-left:-7px;transform:rotate(45deg);
+  background:linear-gradient(135deg,#ffd6ea,#e0507f 50%,#7a1238);box-shadow:0 0 10px rgba(255,140,190,.8)}
+.label{display:block;margin-top:10px;padding:0 2px}.nm,.gift{display:block}
+.nm{font-family:var(--serif);font-weight:700;font-size:14.5px;line-height:1.2;color:var(--cream)}
+.pr{display:flex;align-items:baseline;gap:6px;margin-top:5px;flex-wrap:wrap}
+.pr b{font-size:16.5px;color:var(--gold2)}
+.pr s{font-size:12px;color:#c9a99a}
+.gift{margin-top:4px;font-size:11.5px;color:#f0bfd2}
+.badge{position:absolute;top:10px;right:-4px;z-index:3;font-size:10.5px;font-weight:800;letter-spacing:.6px;color:#fff;padding:3px 8px;border-radius:999px;
+  background:linear-gradient(135deg,#e0304f,#9b0f2a);box-shadow:0 2px 6px rgba(0,0,0,.4)}
+
+/* ---------- drag ghost & tray ---------- */
+#ghost{position:fixed;left:0;top:0;width:118px;z-index:70;pointer-events:none;display:none;will-change:transform;
+  filter:drop-shadow(0 18px 22px rgba(0,0,0,.6)) drop-shadow(0 0 18px rgba(246,226,168,.55))}
+#ghost img{width:100%;height:auto;aspect-ratio:1;object-fit:cover;border-radius:8px;box-shadow:0 0 0 3px #e7c77e;display:block}
+#ghost.back{transition:transform .38s cubic-bezier(.3,.7,.3,1),opacity .38s}
+#tray{position:fixed;left:50%;bottom:max(12px,env(safe-area-inset-bottom));z-index:40;width:min(92vw,440px);height:70px;transform:translateX(-50%);
+  border-radius:44px;display:flex;align-items:center;justify-content:center;gap:12px;text-align:center;padding:0 22px;
+  background:
+    radial-gradient(120% 140% at 50% 0%,rgba(255,255,255,.16),transparent 55%),
+    repeating-linear-gradient(90deg,rgba(255,255,255,.035) 0 1px,transparent 1px 4px),
+    radial-gradient(circle at 50% 60%,#8d2350,#4a0f29 70%);
+  box-shadow:0 0 0 3px #b68a3e,0 0 0 5px #f6e2a8,0 0 0 7px #7a5a26,0 14px 30px rgba(0,0,0,.6),inset 0 6px 16px rgba(0,0,0,.55);
+  transition:transform .3s cubic-bezier(.3,.7,.3,1.4),box-shadow .3s}
+#tray .ico{font-size:22px;filter:drop-shadow(0 2px 3px rgba(0,0,0,.5))}
+#tray p{font-family:var(--serif);font-size:15px;font-weight:700;color:var(--gold2);line-height:1.2}
+#tray p small{display:block;font-family:var(--sans);font-weight:500;font-size:11.5px;color:#f1d7c4;letter-spacing:.3px;margin-top:2px}
+body.dragging #tray{transform:translateX(-50%) scale(1.06);box-shadow:0 0 0 3px #b68a3e,0 0 0 5px #f6e2a8,0 0 0 7px #7a5a26,0 0 40px 8px rgba(246,226,168,.45),inset 0 6px 16px rgba(0,0,0,.55)}
+#tray.over{transform:translateX(-50%) scale(1.13)!important;box-shadow:0 0 0 3px #b68a3e,0 0 0 6px #fff3cc,0 0 0 8px #7a5a26,0 0 70px 18px rgba(255,220,140,.7),inset 0 6px 16px rgba(0,0,0,.4)!important}
+#burst{position:fixed;inset:0;pointer-events:none;z-index:75}
+
+/* ---------- reveal card ---------- */
+#reveal{position:fixed;inset:0;z-index:80;display:none;align-items:center;justify-content:center;padding:16px;background:rgba(10,2,6,.78);backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px)}
+#reveal.on{display:flex}
+.card{position:relative;width:min(100%,420px);max-height:calc(100vh - 32px);overflow:auto;border-radius:22px;padding:16px 16px 18px;color:var(--ink);
+  background:linear-gradient(180deg,#fffaf2,#f4e9d8);box-shadow:0 0 0 2px #c99a48,0 0 0 6px #3a0a1f,0 0 0 8px #e7c77e,0 30px 70px rgba(0,0,0,.7);
+  animation:pop .5s cubic-bezier(.2,.9,.3,1.25)}
+@keyframes pop{from{transform:scale(.6) rotate(-4deg);opacity:0}to{transform:none;opacity:1}}
+.card .x{position:absolute;top:8px;right:8px;width:40px;height:40px;border-radius:50%;font-size:22px;line-height:1;color:#3a0a1f;background:rgba(255,255,255,.85);box-shadow:0 2px 6px rgba(0,0,0,.25);z-index:2}
+.card img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover;border-radius:14px;box-shadow:0 8px 20px rgba(60,20,30,.3);background:#efe3d2}
+.card .eyebrow{color:#9c7430;margin-top:14px}
+.card h3{font-family:var(--serif);font-size:23px;line-height:1.15;color:#3a0a1f;margin:4px 0 6px}
+.card .sub{font-size:14px;color:#6b4d55}
+.card .giftline{margin-top:10px;font-size:14px;font-weight:700;color:#8d2350;display:flex;gap:6px;align-items:center}
+.card .row{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:14px}
+.card .price b{font-size:26px;color:#4a0f29}
+.card .price s{font-size:15px;color:#8a6f76;margin-left:6px}
+.card .note{font-size:12px;color:#7a5d66;margin-top:4px}
+.get{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;border-radius:999px;text-decoration:none;font-weight:800;font-size:17px;letter-spacing:.3px;
+  color:#fff;background:linear-gradient(180deg,#8d2350,#4a0f29);box-shadow:0 0 0 2px #d9b46a,0 8px 18px rgba(74,15,41,.4);white-space:nowrap}
+.card .back{display:block;margin:14px auto 0;font-size:13.5px;font-weight:700;color:#6b4d55;text-decoration:underline;padding:6px}
+
+.shop{display:block;max-width:520px;margin:10px auto 0;text-align:center;padding:16px;border-radius:16px;font-weight:800;font-size:16px;text-decoration:none;
+  color:var(--gold2);border:2px solid rgba(217,180,106,.7);background:rgba(18,5,11,.5)}
+.foot{text-align:center;font-size:12px;color:#d7bcae;margin:16px 0 0}
+.foot p+p{margin-top:6px}
+
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .beams{display:none}
+}
 </style>
 </head>
-<body>
-<div class="wrap">
-<header>
-  <img src="img/logo.jpg" alt="Paycheck Planner Co. logo" width="84" height="84">
-  <h1>Paycheck Planner Co.</h1>
-  <p>Digital planners &amp; printables · Instant downloads</p>
-</header>
+<body class="locked">
+<div class="beams" aria-hidden="true"><i></i><i></i><i></i></div>
+<canvas id="dust" aria-hidden="true"></canvas>
 
-<div class="banner" id="bf-banner"></div>
+<button id="snd" type="button" aria-pressed="false" aria-label="Sound off. Tap to turn sound on" data-label="Sound off">
+  <svg class="off" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9v6h4l5 5V4L7 9H3zm13.6 3 2.7-2.7-1.4-1.4-2.7 2.7-2.7-2.7-1.4 1.4 2.7 2.7-2.7 2.7 1.4 1.4 2.7-2.7 2.7 2.7 1.4-1.4L16.6 12z"/></svg>
+  <svg class="on" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3A4.5 4.5 0 0 0 14 8v8a4.5 4.5 0 0 0 2.5-4zM14 3.2v2.1a7 7 0 0 1 0 13.4v2.1a9 9 0 0 0 0-17.6z"/></svg>
+</button>
 
-<main class="list" id="products">
-<noscript>
-  <h2 class="sec-title">Bundles</h2>
-  <a class="card" href="https://ycu9g1-xy.myshopify.com/products/ultimate-finance-bundle-budget-debt-payoff-savings-spreadsheets-for-google-sheets-excel">Ultimate Finance Bundle – $29.99</a>
-  <a class="card" href="https://ycu9g1-xy.myshopify.com/products/2027-money-starter-bundle">2027 Money Starter Bundle – $16.99</a>
-  <a class="card" href="https://ycu9g1-xy.myshopify.com/products/debt-free-bundle">Debt-Free Bundle – $18.99</a>
-  <a class="card" href="https://ycu9g1-xy.myshopify.com/products/holiday-money-bundle">Holiday Money Bundle – $13.99</a>
-  <h2 class="sec-title">Budget &amp; Finance Planners</h2>
-  <a class="card" href="https://ycu9g1-xy.myshopify.com/products/2027-budget-planner-printable-money-reset-planner-annual-budget-debt-payoff-savings-challenges-monthly-finance-tracker-pdf">2027 Money Reset Planner – $14.99</a>
-  <a class="card" href="https://ycu9g1-xy.myshopify.com/products/paycheck-budget-planner-spreadsheet-2027-google-sheets-excel-budget-template">Paycheck Budget Planner – $14.99</a>
-  <a class="card" href="https://ycu9g1-xy.myshopify.com/products/debt-snowball-avalanche-spreadsheet-debt-payoff-planner-for-google-sheets-excel">Debt Snowball &amp; Avalanche Planner – $12.99</a>
-  <a class="card" href="https://ycu9g1-xy.myshopify.com/products/savings-tracker-spreadsheet-sinking-funds-emergency-fund-tracker-for-google-sheets-excel">Savings Tracker Spreadsheet – $9.99</a>
-  <a class="card" href="https://ycu9g1-xy.myshopify.com/products/savings-challenge-pack-12-color-in-savings-trackers">Savings Challenge Pack – $6</a>
-  <a class="card" href="https://ycu9g1-xy.myshopify.com/products/monthly-bill-tracker-2027">Monthly Bill Tracker 2027 – $6</a>
-  <h2 class="sec-title">Holiday &amp; Seasonal</h2>
-  <a class="card" href="https://ycu9g1-xy.myshopify.com/products/christmas-budget-gift-list-planner-2026">Christmas Budget &amp; Gift List Planner 2026 – $7</a>
-  <h2 class="sec-title">Study &amp; Kids</h2>
-  <a class="card" href="https://ycu9g1-xy.myshopify.com/products/pink-kawaii-study-girl-kit">Pink Kawaii Study Girl Kit – $2.99</a>
-  <h2 class="sec-title">Faith / Ramadan</h2>
-  <a class="card" href="https://ycu9g1-xy.myshopify.com/products/ayah-reflection-journal">Ayah Reflection Journal – $4</a>
-  <a class="card" href="https://ycu9g1-xy.myshopify.com/products/ramadan-planner">Ramadan Planner – $5</a>
-</noscript>
-</main>
+<div id="intro" role="dialog" aria-label="Vault entrance">
+  <div class="plaque"><small>Paycheck Planner Co.</small><b>The Private Vault</b></div>
+  <div class="stage" id="stage" aria-hidden="true">
+    <div class="spill"></div>
+    <div class="frame"></div>
+    <div class="hole"></div>
+    <div class="door" id="door">
+      <div class="face"></div>
+      <div class="bolts"></div>
+      <div class="wheel"><i style="--r:0deg"></i><i style="--r:60deg"></i><i style="--r:120deg"></i><div class="hub"></div></div>
+    </div>
+  </div>
+  <div class="intro-actions">
+    <button class="cta" id="unlock" type="button">Unlock the vault</button>
+    <span class="hint-sm">Tip: tap the gold speaker for sound</span>
+    <button class="skip" id="skip" type="button">Skip intro</button>
+  </div>
+</div>
 
-<a class="shop" href="https://ycu9g1-xy.myshopify.com">Browse the full shop →</a>
-<p class="note" id="foot-note">Secure checkout at Paycheck Planner Co. · Your download arrives after payment</p>
-<footer>© <span id="y">2026</span> Paycheck Planner Co.</footer>
+<div class="wrap" id="main">
+  <header>
+    <img class="logo" src="img/logo.jpg" alt="Paycheck Planner Co. logo" width="68" height="68">
+    <div class="eyebrow">Paycheck Planner Co.</div>
+    <h1>The Private Vault</h1>
+    <p class="lede">Digital planners & printables, kept like treasure. Instant downloads, ready to gift or keep.</p>
+    <div class="banner" id="bf-banner"></div>
+    <div class="how" aria-hidden="true"><span>✋ Drag a treasure onto the velvet tray, or just tap it</span></div>
+  </header>
+
+  <main class="room" id="room">
+  <noscript>
+    <a class="item" href="https://ycu9g1-xy.myshopify.com/products/ultimate-finance-bundle-budget-debt-payoff-savings-spreadsheets-for-google-sheets-excel">Ultimate Finance Bundle – $29.99</a><br>
+    <a class="item" href="https://ycu9g1-xy.myshopify.com/products/2027-money-starter-bundle">2027 Money Starter Bundle – $16.99</a><br>
+    <a class="item" href="https://ycu9g1-xy.myshopify.com/products/debt-free-bundle">Debt-Free Bundle – $18.99</a><br>
+    <a class="item" href="https://ycu9g1-xy.myshopify.com/products/holiday-money-bundle">Holiday Money Bundle – $13.99</a><br>
+    <a class="item" href="https://ycu9g1-xy.myshopify.com/products/2027-budget-planner-printable-money-reset-planner-annual-budget-debt-payoff-savings-challenges-monthly-finance-tracker-pdf">2027 Money Reset Planner – $14.99</a><br>
+    <a class="item" href="https://ycu9g1-xy.myshopify.com/products/paycheck-budget-planner-spreadsheet-2027-google-sheets-excel-budget-template">Paycheck Budget Spreadsheet 2027 – $11.99</a><br>
+    <a class="item" href="https://ycu9g1-xy.myshopify.com/products/debt-snowball-avalanche-spreadsheet-debt-payoff-planner-for-google-sheets-excel">Debt Payoff Tracker Spreadsheet – $8.99</a><br>
+    <a class="item" href="https://ycu9g1-xy.myshopify.com/products/savings-tracker-spreadsheet-sinking-funds-emergency-fund-tracker-for-google-sheets-excel">Savings Tracker Spreadsheet – $7.99</a><br>
+    <a class="item" href="https://ycu9g1-xy.myshopify.com/products/savings-challenge-pack-12-color-in-savings-trackers">Savings Challenge Pack – $6</a><br>
+    <a class="item" href="https://ycu9g1-xy.myshopify.com/products/monthly-bill-tracker-2027">Monthly Bill Tracker 2027 – $6</a><br>
+    <a class="item" href="https://ycu9g1-xy.myshopify.com/products/christmas-budget-gift-list-planner-2026">Christmas Budget & Gift List Planner 2026 – $6.99</a><br>
+    <a class="item" href="https://ycu9g1-xy.myshopify.com/products/pink-kawaii-study-girl-kit">Pink Kawaii Study Girl Kit – $2.99</a><br>
+    <a class="item" href="https://ycu9g1-xy.myshopify.com/products/ayah-reflection-journal">Ayah Reflection Journal – $4</a><br>
+    <a class="item" href="https://ycu9g1-xy.myshopify.com/products/ramadan-planner">Ramadan Planner – $5</a><br>
+  </noscript>
+  </main>
+
+  <a class="shop" href="https://ycu9g1-xy.myshopify.com">Browse the full shop →</a>
+  <div class="foot">
+    <p>Secure checkout at Paycheck Planner Co. · Your download arrives after payment</p>
+    <p>© <span id="y">2026</span> Paycheck Planner Co.</p>
+  </div>
+</div>
+
+<div id="tray" aria-hidden="true"><span class="ico">👑</span><p>The Claim Tray<small>Drop a treasure here to open it</small></p></div>
+<div id="ghost" aria-hidden="true"><img alt=""></div>
+<canvas id="burst" aria-hidden="true"></canvas>
+
+<div id="reveal" role="dialog" aria-modal="true" aria-labelledby="rv-name">
+  <div class="card">
+    <button class="x" id="rv-x" type="button" aria-label="Close">×</button>
+    <img id="rv-img" alt="" width="420" height="420">
+    <div class="eyebrow" id="rv-kind"></div>
+    <h3 id="rv-name"></h3>
+    <p class="sub" id="rv-sub"></p>
+    <p class="giftline"><span aria-hidden="true">🎁</span><span id="rv-gift"></span></p>
+    <div class="row">
+      <div class="price" id="rv-price"></div>
+      <a class="get" id="rv-get" href="#" rel="noopener">Get it →</a>
+    </div>
+    <p class="note" id="rv-note"></p>
+    <button class="back" id="rv-back" type="button">Back to the vault</button>
+  </div>
 </div>
 
 <script>
-/* ==== TO ADD A PRODUCT: copy one { ... } block below, edit it, keep the commas.
-   section picks the group. shop:true uses the Shopify sale. Bundle stays first. ==== */
-const SECTIONS = ["Bundles", "Budget & Finance Planners", "Holiday & Seasonal", "Study & Kids", "Faith / Ramadan"];
+/* ==== Product data: generated from the live store's /products.json (prices are the store's prices). ====
+   To add a product: copy one { ... } block, keep the commas. kind: bar | ledger | jewel. */
+const SHELVES = [
+  { id:"Bundles", title:"The Gold Reserve", tag:"Bundles · the biggest bars in the vault", kind:"bar" },
+  { id:"Planners", title:"Ledgers & Strongboxes", tag:"Budget & finance planners", kind:"ledger" },
+  { id:"Holiday", title:"The Holiday Jewel Box", tag:"Holiday & seasonal", kind:"jewel" },
+  { id:"Study", title:"The Pink Jewel Box", tag:"Study & kids", kind:"jewel" },
+  { id:"Faith", title:"The Heirloom Chest", tag:"Faith · Ramadan & Quran reflection", kind:"jewel" }
+];
 const PRODUCTS = [
-  { name: "Ultimate Finance Bundle", sub: "Budget, debt payoff & savings spreadsheets", price: 29.99,
-    link: "https://ycu9g1-xy.myshopify.com/products/ultimate-finance-bundle-budget-debt-payoff-savings-spreadsheets-for-google-sheets-excel", img: "img/ultimate-finance-bundle.jpg", shop: true, section: "Bundles" },
-  { name: "2027 Money Starter Bundle", sub: "Budget planner, bill tracker & savings challenges", price: 16.99,
-    link: "https://ycu9g1-xy.myshopify.com/products/2027-money-starter-bundle", img: "img/2027-money-starter-bundle.jpg", shop: true, section: "Bundles" },
-  { name: "Debt-Free Bundle", sub: "Debt payoff spreadsheet, 2027 planner & bill tracker", price: 18.99,
-    link: "https://ycu9g1-xy.myshopify.com/products/debt-free-bundle", img: "img/debt-free-bundle.jpg", shop: true, section: "Bundles" },
-  { name: "Holiday Money Bundle", sub: "Christmas budget, savings challenges & sinking funds", price: 13.99,
-    link: "https://ycu9g1-xy.myshopify.com/products/holiday-money-bundle", img: "img/holiday-money-bundle.jpg", shop: true, section: "Bundles" },
-  { name: "2027 Money Reset Planner", sub: "47 printable pages · budget, debt & savings reset", price: 14.99,
-    link: "https://ycu9g1-xy.myshopify.com/products/2027-budget-planner-printable-money-reset-planner-annual-budget-debt-payoff-savings-challenges-monthly-finance-tracker-pdf", img: "img/2027-money-reset.jpg", shop: true, section: "Budget & Finance Planners" },
-  { name: "Paycheck Budget Planner", sub: "Google Sheets & Excel · budget by paycheck", price: 14.99,
-    link: "https://ycu9g1-xy.myshopify.com/products/paycheck-budget-planner-spreadsheet-2027-google-sheets-excel-budget-template", img: "img/paycheck-budget.jpg", shop: true, section: "Budget & Finance Planners" },
-  { name: "Debt Snowball & Avalanche Planner", sub: "Google Sheets & Excel · see your debt-free date", price: 12.99,
-    link: "https://ycu9g1-xy.myshopify.com/products/debt-snowball-avalanche-spreadsheet-debt-payoff-planner-for-google-sheets-excel", img: "img/debt-snowball.jpg", shop: true, section: "Budget & Finance Planners" },
-  { name: "Savings Tracker Spreadsheet", sub: "Sinking funds & emergency fund tracker", price: 9.99,
-    link: "https://ycu9g1-xy.myshopify.com/products/savings-tracker-spreadsheet-sinking-funds-emergency-fund-tracker-for-google-sheets-excel", img: "img/savings-tracker.jpg", shop: true, section: "Budget & Finance Planners" },
-  { name: "Savings Challenge Pack", sub: "18 printable pages · 12 color-in savings trackers", price: 6,
-    link: "https://ycu9g1-xy.myshopify.com/products/savings-challenge-pack-12-color-in-savings-trackers", img: "img/savings-challenge-pack.jpg", shop: true, section: "Budget & Finance Planners" },
-  { name: "Monthly Bill Tracker 2027", sub: "Never miss a due date: 12 monthly trackers + subscription audit", price: 6,
-    link: "https://ycu9g1-xy.myshopify.com/products/monthly-bill-tracker-2027", img: "img/bill-tracker.jpg", shop: true, section: "Budget & Finance Planners" },
-  { name: "Christmas Budget & Gift List Planner 2026", sub: "29 printable pages · budget & gift list", price: 7,
-    link: "https://ycu9g1-xy.myshopify.com/products/christmas-budget-gift-list-planner-2026", img: "img/christmas-budget.jpg", shop: true, section: "Holiday & Seasonal" },
-  { name: "Pink Kawaii Study Girl Kit", sub: "48 stickers, study planner & wallpapers", price: 2.99,
-    link: "https://ycu9g1-xy.myshopify.com/products/pink-kawaii-study-girl-kit", img: "img/kawaii-study-kit.jpg", shop: true, section: "Study & Kids" },
-  { name: "Ayah Reflection Journal", sub: "Guided Quran reflection · US Letter & A4", price: 4,
-    link: "https://ycu9g1-xy.myshopify.com/products/ayah-reflection-journal", img: "img/ayah-reflection-journal.jpg", shop: true, section: "Faith / Ramadan" },
-  { name: "Ramadan Planner", sub: "Undated printable · prayer, fasting & gratitude", price: 5,
-    link: "https://ycu9g1-xy.myshopify.com/products/ramadan-planner", img: "img/ramadan-planner.jpg", shop: true, section: "Faith / Ramadan" }
+  {"name": "Ultimate Finance Bundle", "sub": "Paycheck budget, debt payoff & savings spreadsheets · Google Sheets & Excel", "gift": "The perfect gift for 2027", "price": 29.99, "link": "https://ycu9g1-xy.myshopify.com/products/ultimate-finance-bundle-budget-debt-payoff-savings-spreadsheets-for-google-sheets-excel", "img": "https://cdn.shopify.com/s/files/1/0861/5834/4357/files/ultimate-finance-bundle-budget-debt-payoff-savings-spreadsheets-for-google-sheets-excel.png?v=1795844222", "shelf": "Bundles"},
+  {"name": "2027 Money Starter Bundle", "sub": "Budget planner, bill tracker & savings challenges", "gift": "The perfect gift for 2027", "price": 16.99, "link": "https://ycu9g1-xy.myshopify.com/products/2027-money-starter-bundle", "img": "https://cdn.shopify.com/s/files/1/0861/5834/4357/files/2027-money-starter-bundle.png?v=1795843842", "shelf": "Bundles"},
+  {"name": "Debt-Free Bundle", "sub": "Debt payoff spreadsheet, 2027 planner & bill tracker", "gift": "The perfect gift for a fresh 2027", "price": 18.99, "link": "https://ycu9g1-xy.myshopify.com/products/debt-free-bundle", "img": "https://cdn.shopify.com/s/files/1/0861/5834/4357/files/debt-free-bundle.png?v=1795843774", "shelf": "Bundles"},
+  {"name": "Holiday Money Bundle", "sub": "Christmas budget, savings challenges & sinking funds", "gift": "The perfect gift for a calmer Christmas", "price": 13.99, "link": "https://ycu9g1-xy.myshopify.com/products/holiday-money-bundle", "img": "https://cdn.shopify.com/s/files/1/0861/5834/4357/files/holiday-money-bundle.png?v=1795843679", "shelf": "Bundles"},
+  {"name": "2027 Money Reset Planner", "sub": "47 printable pages · budget, debt & savings reset", "gift": "The perfect gift for 2027", "price": 14.99, "link": "https://ycu9g1-xy.myshopify.com/products/2027-budget-planner-printable-money-reset-planner-annual-budget-debt-payoff-savings-challenges-monthly-finance-tracker-pdf", "img": "https://cdn.shopify.com/s/files/1/0861/5834/4357/files/2027-budget-planner-printable-money-reset-planner-annual-budget-debt-payoff-savings-challenges-monthly-finance-tracker-pdf.png?v=1795844149", "shelf": "Planners"},
+  {"name": "Paycheck Budget Spreadsheet 2027", "sub": "Google Sheets & Excel · budget by paycheck", "gift": "The perfect gift for 2027", "price": 11.99, "link": "https://ycu9g1-xy.myshopify.com/products/paycheck-budget-planner-spreadsheet-2027-google-sheets-excel-budget-template", "img": "https://cdn.shopify.com/s/files/1/0861/5834/4357/files/paycheck-budget-planner-spreadsheet-2027-google-sheets-excel-budget-template.png?v=1795844448", "shelf": "Planners"},
+  {"name": "Debt Payoff Tracker Spreadsheet", "sub": "Snowball & avalanche · Google Sheets & Excel", "gift": "The perfect gift for a fresh 2027", "price": 8.99, "link": "https://ycu9g1-xy.myshopify.com/products/debt-snowball-avalanche-spreadsheet-debt-payoff-planner-for-google-sheets-excel", "img": "https://cdn.shopify.com/s/files/1/0861/5834/4357/files/debt-snowball-avalanche-spreadsheet-debt-payoff-planner-for-google-sheets-excel.png?v=1795844357", "shelf": "Planners"},
+  {"name": "Savings Tracker Spreadsheet", "sub": "Sinking funds & emergency fund tracker", "gift": "The perfect gift for 2027", "price": 7.99, "link": "https://ycu9g1-xy.myshopify.com/products/savings-tracker-spreadsheet-sinking-funds-emergency-fund-tracker-for-google-sheets-excel", "img": "https://cdn.shopify.com/s/files/1/0861/5834/4357/files/savings-tracker-spreadsheet-sinking-funds-emergency-fund-tracker-for-google-sheets-excel.png?v=1795844289", "shelf": "Planners"},
+  {"name": "Savings Challenge Pack", "sub": "18 printable pages · 12 color-in savings trackers", "gift": "The perfect gift for 2027", "price": 6, "link": "https://ycu9g1-xy.myshopify.com/products/savings-challenge-pack-12-color-in-savings-trackers", "img": "https://cdn.shopify.com/s/files/1/0861/5834/4357/files/savings-challenge-pack-12-color-in-savings-trackers.png?v=1795843922", "shelf": "Planners"},
+  {"name": "Monthly Bill Tracker 2027", "sub": "12 monthly trackers + subscription audit", "gift": "The perfect gift for 2027", "price": 6, "link": "https://ycu9g1-xy.myshopify.com/products/monthly-bill-tracker-2027", "img": "https://cdn.shopify.com/s/files/1/0861/5834/4357/files/monthly-bill-tracker-2027.png?v=1795843994", "shelf": "Planners"},
+  {"name": "Christmas Budget & Gift List Planner 2026", "sub": "Printable budget & gift list planner", "gift": "The perfect gift for a calmer Christmas", "price": 6.99, "link": "https://ycu9g1-xy.myshopify.com/products/christmas-budget-gift-list-planner-2026", "img": "https://cdn.shopify.com/s/files/1/0861/5834/4357/files/christmas-budget-gift-list-planner-2026.png?v=1795844071", "shelf": "Holiday"},
+  {"name": "Pink Kawaii Study Girl Kit", "sub": "48 stickers, study planner & wallpapers", "gift": "The perfect gift for students", "price": 2.99, "link": "https://ycu9g1-xy.myshopify.com/products/pink-kawaii-study-girl-kit", "img": "https://cdn.shopify.com/s/files/1/0861/5834/4357/files/pink-kawaii-study-girl-kit.png?v=1795843603", "shelf": "Study"},
+  {"name": "Ayah Reflection Journal", "sub": "Guided Quran reflection · US Letter & A4", "gift": "A thoughtful, meaningful gift", "price": 4, "link": "https://ycu9g1-xy.myshopify.com/products/ayah-reflection-journal", "img": "https://cdn.shopify.com/s/files/1/0861/5834/4357/files/ayah-reflection-journal.png?v=1795843499", "shelf": "Faith"},
+  {"name": "Ramadan Planner", "sub": "Undated printable · prayer, fasting & gratitude", "gift": "A meaningful gift for Ramadan", "price": 5, "link": "https://ycu9g1-xy.myshopify.com/products/ramadan-planner", "img": "https://cdn.shopify.com/s/files/1/0861/5834/4357/files/ramadan-planner.png?v=1795843331", "shelf": "Faith"}
 ];
 
-const dubaiDate = () => new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Dubai", year: "numeric", month: "2-digit", day: "2-digit" }).format(new Date());
+const IMG = (u, w) => u + (u.includes("?") ? "&" : "?") + "width=" + w;
+const dubaiDate = () => new Intl.DateTimeFormat("en-CA",{timeZone:"Asia/Dubai",year:"numeric",month:"2-digit",day:"2-digit"}).format(new Date());
 const today = dubaiDate();
 const BF_ON = today >= "2026-11-20" && today <= "2026-12-03";
-const BF_SOON = today < "2026-11-20";
 const money = n => (Number.isInteger(n) ? "$" + n : "$" + n.toFixed(2));
 const salePrice = n => Math.round(n * 0.7 * 100) / 100;
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&","<":"<",">":">",'"':"""}[c]));
+const reduced = matchMedia("(prefers-reduced-motion: reduce)").matches;
+const $ = id => document.getElementById(id);
 
-const banner = document.getElementById("bf-banner");
-if (BF_ON) {
-  banner.textContent = "Black Friday: 30% off shop products through December 3";
-  banner.classList.add("on");
-} else if (BF_SOON) {
-  banner.textContent = "Black Friday: 30% off shop products, November 20–December 3";
-  banner.classList.add("on");
-}
+if (BF_ON) { const b = $("bf-banner"); b.textContent = "Black Friday: 30% off applies automatically at checkout, until December 3"; b.classList.add("on"); }
+$("y").textContent = new Date().getFullYear();
 
-const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-let imgIndex = 0;
-document.getElementById("products").innerHTML = SECTIONS.map(sec => {
-  const items = PRODUCTS.filter(p => p.section === sec);
+/* ---------- render shelves ---------- */
+let n = 0;
+$("room").innerHTML = SHELVES.map(sh => {
+  const items = PRODUCTS.filter(p => p.shelf === sh.id);
   if (!items.length) return "";
-  const cards = items.map(p => {
-    const onSale = BF_ON && p.shop;
-    const priceHtml = onSale
-      ? `<span class="was">${esc(money(p.price))}</span><span class="price">${esc(money(salePrice(p.price)))}</span>`
-      : `<span class="price">${esc(money(p.price))}</span>`;
-    const badge = onSale ? "30% OFF" : (p.badge || "");
-    const lazy = imgIndex++ > 1 ? 'loading="lazy"' : "";
-    return `
-  <a class="card" href="${esc(p.link)}" rel="noopener">
-    ${badge ? `<span class="badge">${esc(badge)}</span>` : ""}
-    <div class="thumb"><img src="${esc(p.img)}" alt="${esc(p.name)}" width="108" height="128" ${lazy}></div>
-    <div class="info">
-      <div class="name">${esc(p.name)}</div>
-      ${p.sub ? `<div class="sub">${esc(p.sub)}</div>` : ""}
-      <div class="row"><span>${priceHtml}</span><span class="btn">Get it</span></div>
-    </div>
-  </a>`;
-  }).join("");
-  return `<h2 class="sec-title">${esc(sec)}</h2><div class="sec">${cards}</div>`;
+  return `<section class="shelf"><h2>${esc(sh.title)}</h2><p class="tag">${esc(sh.tag)}</p><div class="grid">${items.map(p => {
+    const i = PRODUCTS.indexOf(p); n++;
+    const pr = BF_ON ? `<b>${money(salePrice(p.price))}</b><s>${money(p.price)}</s>` : `<b>${money(p.price)}</b>`;
+    return `<button type="button" class="item k-${sh.kind}" data-i="${i}" aria-label="${esc(p.name)}, ${money(p.price)}. Open details">
+      <span class="plate">No. ${String(n).padStart(2,"0")}</span>${BF_ON ? '<span class="badge">30% OFF</span>' : ""}
+      <span class="velvet"><img src="${IMG(p.img,360)}" alt="${esc(p.name)} mockup" width="360" height="360" ${n > 4 ? 'loading="lazy"' : 'fetchpriority="high"'} decoding="async" draggable="false"></span>
+      <span class="label"><span class="nm">${esc(p.name)}</span><span class="pr">${pr}</span><span class="gift">🎁 ${esc(p.gift)}</span></span>
+    </button>`; }).join("")}</div></section>`;
 }).join("");
-document.getElementById("y").textContent = new Date().getFullYear();
+
+/* ---------- procedural sound (WebAudio, nothing to download) ---------- */
+const Snd = (() => {
+  let ctx = null, master = null, hum = null, on = false;
+  const init = () => {
+    if (ctx) return;
+    const AC = window.AudioContext || window.webkitAudioContext; if (!AC) return;
+    ctx = new AC(); master = ctx.createGain(); master.gain.value = .55; master.connect(ctx.destination);
+  };
+  const noise = (dur) => { const b = ctx.createBuffer(1, Math.ceil(ctx.sampleRate*dur), ctx.sampleRate); const d = b.getChannelData(0); for (let i=0;i<d.length;i++) d[i] = Math.random()*2-1; const s = ctx.createBufferSource(); s.buffer = b; return s; };
+  const env = (g, t, a, peak, dec) => { g.gain.setValueAtTime(0.0001, t); g.gain.exponentialRampToValueAtTime(peak, t+a); g.gain.exponentialRampToValueAtTime(0.0001, t+a+dec); };
+  const fx = {
+    tick(){ const t=ctx.currentTime, o=ctx.createOscillator(), g=ctx.createGain(); o.type="square"; o.frequency.value=2400; o.connect(g).connect(master); env(g,t,.002,.08,.03); o.start(t); o.stop(t+.06); },
+    clunk(){ const t=ctx.currentTime;
+      const o=ctx.createOscillator(), g=ctx.createGain(); o.type="sine"; o.frequency.setValueAtTime(140,t); o.frequency.exponentialRampToValueAtTime(42,t+.25); o.connect(g).connect(master); env(g,t,.004,.9,.45); o.start(t); o.stop(t+.6);
+      const s=noise(.25), f=ctx.createBiquadFilter(), g2=ctx.createGain(); f.type="lowpass"; f.frequency.value=900; s.connect(f).connect(g2).connect(master); env(g2,t,.002,.5,.18); s.start(t);
+      const m=ctx.createOscillator(), g3=ctx.createGain(); m.type="triangle"; m.frequency.value=620; m.connect(g3).connect(master); env(g3,t+.01,.002,.12,.2); m.start(t); m.stop(t+.35); },
+    creak(){ const t=ctx.currentTime, d=1.5, o=ctx.createOscillator(), f=ctx.createBiquadFilter(), g=ctx.createGain(), lfo=ctx.createOscillator(), lg=ctx.createGain();
+      o.type="sawtooth"; o.frequency.setValueAtTime(95,t); o.frequency.linearRampToValueAtTime(150,t+d*.6); o.frequency.linearRampToValueAtTime(80,t+d);
+      lfo.frequency.value=17; lg.gain.value=14; lfo.connect(lg).connect(o.frequency);
+      f.type="bandpass"; f.frequency.value=700; f.Q.value=6; o.connect(f).connect(g).connect(master);
+      g.gain.setValueAtTime(.0001,t); g.gain.exponentialRampToValueAtTime(.22,t+.25); g.gain.setValueAtTime(.22,t+d-.4); g.gain.exponentialRampToValueAtTime(.0001,t+d);
+      o.start(t); lfo.start(t); o.stop(t+d); lfo.stop(t+d); },
+    chime(){ const t=ctx.currentTime; [1568,2093,2637,3136].forEach((fq,i)=>{ const o=ctx.createOscillator(), g=ctx.createGain(); o.type="sine"; o.frequency.value=fq*(1+Math.random()*.004); o.connect(g).connect(master); env(g,t+i*.055,.003,.18/(i*.4+1),.9); o.start(t+i*.055); o.stop(t+i*.055+1); }); },
+    coins(){ for(let k=0;k<6;k++) setTimeout(()=>{ if(!ctx) return; const t=ctx.currentTime,o=ctx.createOscillator(),g=ctx.createGain(); o.type="sine"; o.frequency.value=2200+Math.random()*1800; o.connect(g).connect(master); env(g,t,.002,.1,.35); o.start(t); o.stop(t+.4); }, k*70+Math.random()*40); fx.chime(); },
+    whoosh(){ const t=ctx.currentTime, s=noise(.6), f=ctx.createBiquadFilter(), g=ctx.createGain(); f.type="bandpass"; f.Q.value=1.2; f.frequency.setValueAtTime(350,t); f.frequency.exponentialRampToValueAtTime(2600,t+.32); f.frequency.exponentialRampToValueAtTime(600,t+.55);
+      s.connect(f).connect(g).connect(master); g.gain.setValueAtTime(.0001,t); g.gain.exponentialRampToValueAtTime(.35,t+.18); g.gain.exponentialRampToValueAtTime(.0001,t+.55); s.start(t); s.stop(t+.6); }
+  };
+  const startHum = () => { if (hum || !ctx) return; const g=ctx.createGain(); g.gain.value=0; g.connect(master);
+    const a=ctx.createOscillator(), b=ctx.createOscillator(), c=ctx.createOscillator(); a.frequency.value=55; b.frequency.value=110.6; c.frequency.value=164.8; a.type=b.type="sine"; c.type="triangle";
+    const gc=ctx.createGain(); gc.gain.value=.25; c.connect(gc).connect(g); a.connect(g); b.connect(g);
+    const lfo=ctx.createOscillator(), lg=ctx.createGain(); lfo.frequency.value=.15; lg.gain.value=.02; lfo.connect(lg).connect(g.gain);
+    [a,b,c,lfo].forEach(o=>o.start()); g.gain.linearRampToValueAtTime(.05, ctx.currentTime+2.5); hum={g,nodes:[a,b,c,lfo]}; };
+  const stopHum = () => { if (!hum) return; const h=hum; hum=null; h.g.gain.cancelScheduledValues(ctx.currentTime); h.g.gain.setTargetAtTime(0,ctx.currentTime,.3); setTimeout(()=>h.nodes.forEach(o=>o.stop()),1500); };
+  return {
+    get on(){ return on; },
+    set(v){ on = v; if (v) { init(); if (!ctx) { on=false; return; } ctx.resume(); if (document.body.classList.contains("inside")) startHum(); } else stopHum(); },
+    play(name){ if (on && ctx) try { fx[name](); } catch(e){} },
+    hum: startHum
+  };
+})();
+const sndBtn = $("snd");
+sndBtn.addEventListener("click", () => {
+  Snd.set(!Snd.on);
+  sndBtn.setAttribute("aria-pressed", Snd.on);
+  sndBtn.setAttribute("aria-label", Snd.on ? "Sound on. Tap to mute" : "Sound off. Tap to turn sound on");
+  sndBtn.dataset.label = Snd.on ? "Sound on" : "Sound off";
+  if (Snd.on) Snd.play("chime");
+  clearTimeout(sndBtn._t); sndBtn._t = setTimeout(() => { sndBtn.dataset.label = ""; }, 2500);
+});
+setTimeout(() => { if (!Snd.on) sndBtn.dataset.label = ""; }, 7000);
+
+/* ---------- vault door intro ---------- */
+const bolts = document.querySelector(".bolts");
+for (let i = 0; i < 12; i++) { const b = document.createElement("span"); b.className = "bolt"; b.style.setProperty("--a", (i*30) + "deg"); bolts.appendChild(b); }
+const intro = $("intro"), door = $("door"), stage = $("stage");
+let opened = false;
+const enter = () => {
+  intro.classList.add("gone"); document.body.classList.remove("locked"); document.body.classList.add("inside");
+  try { sessionStorage.setItem("vaultOpen","1"); } catch(e){}
+  if (Snd.on) Snd.hum();
+  setTimeout(() => intro.remove(), 800);
+};
+const openVault = () => {
+  if (opened) return; opened = true;
+  $("unlock").disabled = true;
+  if (reduced) { enter(); return; }
+  door.classList.add("spin");
+  for (let k = 0; k < 8; k++) setTimeout(() => Snd.play("tick"), k * 130);
+  setTimeout(() => { door.classList.add("unbolted"); Snd.play("clunk"); }, 1150);
+  setTimeout(() => { door.classList.add("open"); stage.classList.add("lit"); Snd.play("creak"); }, 1550);
+  setTimeout(() => { Snd.play("whoosh"); enter(); }, 2900);
+};
+const skipIntro = () => { opened = true; enter(); };
+$("unlock").addEventListener("click", openVault);
+stage.addEventListener("click", openVault);
+$("skip").addEventListener("click", skipIntro);
+let seen = false; try { seen = sessionStorage.getItem("vaultOpen") === "1"; } catch(e){}
+if (seen || reduced || /[?&]intro=0/.test(location.search)) { opened = true; intro.style.transition = "none"; enter(); }
+else setTimeout(() => { if (!opened) openVault(); }, 3500);
+
+/* ---------- gold dust in the light ---------- */
+(() => {
+  const cv = $("dust"); if (reduced) { cv.remove(); return; }
+  const c = cv.getContext("2d"); let W, H, dpr, parts = [];
+  const size = () => { dpr = Math.min(devicePixelRatio || 1, 1.5); W = innerWidth; H = innerHeight; cv.width = W*dpr; cv.height = H*dpr; c.setTransform(dpr,0,0,dpr,0,0);
+    const count = W < 600 ? 38 : 70; parts = Array.from({length:count}, () => ({ x:Math.random()*W, y:Math.random()*H, r:Math.random()*1.8+.4, vy:-(Math.random()*.25+.05), vx:(Math.random()-.5)*.15, a:Math.random()*.6+.2, t:Math.random()*6.28 })); };
+  size(); addEventListener("resize", size);
+  const loop = () => { if (!document.hidden) { c.clearRect(0,0,W,H); for (const p of parts) { p.t += .02; p.x += p.vx + Math.sin(p.t)*.12; p.y += p.vy; if (p.y < -5) { p.y = H+5; p.x = Math.random()*W; }
+      c.globalAlpha = p.a*(.6+.4*Math.sin(p.t*1.3)); c.fillStyle = "#ffe2a0"; c.beginPath(); c.arc(p.x,p.y,p.r,0,6.283); c.fill(); } }
+    requestAnimationFrame(loop); };
+  requestAnimationFrame(loop);
+})();
+
+/* ---------- coin burst on claim ---------- */
+const burst = (x, y) => {
+  if (reduced) return;
+  const cv = $("burst"), c = cv.getContext("2d"), dpr = Math.min(devicePixelRatio||1, 1.5);
+  cv.width = innerWidth*dpr; cv.height = innerHeight*dpr; c.setTransform(dpr,0,0,dpr,0,0);
+  const ps = Array.from({length:34}, () => { const a = Math.random()*Math.PI - Math.PI, s = Math.random()*7+3; return { x, y, vx:Math.cos(a)*s, vy:Math.sin(a)*s-2, r:Math.random()*5+3, life:1 }; });
+  const step = () => { c.clearRect(0,0,innerWidth,innerHeight); let alive = false;
+    for (const p of ps) { p.vy += .32; p.x += p.vx; p.y += p.vy; p.life -= .018; if (p.life <= 0) continue; alive = true;
+      c.globalAlpha = p.life; const g = c.createRadialGradient(p.x-p.r/3,p.y-p.r/3,0,p.x,p.y,p.r); g.addColorStop(0,"#fff6cf"); g.addColorStop(.5,"#e2b85c"); g.addColorStop(1,"#8a6424");
+      c.fillStyle = g; c.beginPath(); c.ellipse(p.x,p.y,p.r,p.r*.75,p.vx*.1,0,6.283); c.fill(); }
+    if (alive) requestAnimationFrame(step); else c.clearRect(0,0,innerWidth,innerHeight); };
+  requestAnimationFrame(step);
+};
+
+/* ---------- reveal card ---------- */
+const reveal = $("reveal"); let lastFocus = null;
+const openCard = (i) => {
+  const p = PRODUCTS[i]; const sh = SHELVES.find(s => s.id === p.shelf);
+  const ri = $("rv-img"); ri.src = IMG(p.img, 360); const hi = new Image(); hi.onload = () => { if (ri.dataset.i == i) ri.src = hi.src; }; ri.dataset.i = i; hi.src = IMG(p.img, 720); $("rv-img").alt = p.name + " mockup";
+  $("rv-kind").textContent = sh ? sh.title : "";
+  $("rv-name").textContent = p.name; $("rv-sub").textContent = p.sub; $("rv-gift").textContent = p.gift;
+  $("rv-price").innerHTML = BF_ON ? `<b>${money(salePrice(p.price))}</b><s>${money(p.price)}</s>` : `<b>${money(p.price)}</b>`;
+  $("rv-note").textContent = BF_ON ? "Store price " + money(p.price) + ". 30% Black Friday discount applies automatically at checkout until Dec 3. Instant download." : "Instant download after checkout.";
+  $("rv-get").href = p.link;
+  lastFocus = document.activeElement; reveal.classList.add("on"); document.body.style.overflow = "hidden";
+  Snd.play("chime"); $("rv-get").focus({preventScroll:true});
+};
+const closeCard = () => { reveal.classList.remove("on"); document.body.style.overflow = ""; Snd.play("whoosh"); if (lastFocus) lastFocus.focus({preventScroll:true}); };
+$("rv-x").addEventListener("click", closeCard); $("rv-back").addEventListener("click", closeCard);
+reveal.addEventListener("click", e => { if (e.target === reveal) closeCard(); });
+addEventListener("keydown", e => { if (e.key === "Escape" && reveal.classList.contains("on")) closeCard(); });
+
+/* ---------- drag & drop (mouse + touch) ---------- */
+const tray = $("tray"), ghost = $("ghost"), gImg = ghost.querySelector("img");
+let drag = null, suppressClick = false;
+const overTray = (x, y) => { const r = tray.getBoundingClientRect(); const pad = 26; return x > r.left-pad && x < r.right+pad && y > r.top-pad*2 && y < r.bottom+pad; };
+const place = (x, y) => { ghost.style.transform = `translate(${x-59}px,${y-59}px) rotate(${drag ? drag.rot : 0}deg)`; };
+const lift = (el, x, y) => {
+  const i = +el.dataset.i; drag = { el, i, x, y, sx:x, sy:y, moved:false, rot: (Math.random()*10-5) };
+  gImg.src = el.querySelector("img").currentSrc || el.querySelector("img").src;
+  ghost.classList.remove("back"); ghost.style.opacity = 1; ghost.style.display = "block"; place(x, y);
+  el.classList.add("lifted"); document.body.classList.add("dragging");
+  Snd.play("coins"); if (navigator.vibrate) try { navigator.vibrate(12); } catch(e){}
+};
+const move = (x, y) => { if (!drag) return; drag.x = x; drag.y = y; place(x, y); tray.classList.toggle("over", overTray(x, y)); };
+const drop = () => {
+  if (!drag) return; const d = drag; drag = null; suppressClick = true; setTimeout(() => suppressClick = false, 350);
+  document.body.classList.remove("dragging"); const hit = tray.classList.contains("over"); tray.classList.remove("over");
+  if (!hit && !d.moved) { ghost.style.display = "none"; d.el.classList.remove("lifted"); openCard(d.i); return; } /* long tap without moving = open */
+  if (hit) { ghost.style.display = "none"; d.el.classList.remove("lifted"); const r = tray.getBoundingClientRect(); burst(r.left + r.width/2, r.top + 10); Snd.play("coins"); openCard(d.i); }
+  else { const r = d.el.getBoundingClientRect(); ghost.classList.add("back"); ghost.style.transform = `translate(${r.left + r.width/2 - 59}px,${r.top + r.width/2 - 59}px) rotate(0deg)`; ghost.style.opacity = .2; Snd.play("whoosh");
+    setTimeout(() => { ghost.style.display = "none"; d.el.classList.remove("lifted"); }, 380); }
+};
+const room = $("room");
+/* mouse / pen: drag after a few pixels */
+room.addEventListener("pointerdown", e => {
+  if (e.pointerType === "touch" || e.button !== 0) return; const el = e.target.closest(".item"); if (!el) return;
+  const sx = e.clientX, sy = e.clientY;
+  const mv = ev => { if (!drag && Math.hypot(ev.clientX-sx, ev.clientY-sy) > 6) { lift(el, ev.clientX, ev.clientY); drag.moved = true; } if (drag) { ev.preventDefault(); move(ev.clientX, ev.clientY); } };
+  const up = () => { removeEventListener("pointermove", mv); removeEventListener("pointerup", up); removeEventListener("pointercancel", up); drop(); };
+  addEventListener("pointermove", mv); addEventListener("pointerup", up); addEventListener("pointercancel", up);
+});
+/* touch: press and hold ~0.2s to pick up (so normal swipes still scroll), then drag */
+let tTimer = null, tStart = null;
+room.addEventListener("touchstart", e => {
+  const el = e.target.closest(".item"); if (!el || e.touches.length > 1) return;
+  const t = e.touches[0]; tStart = { x:t.clientX, y:t.clientY, sx:t.clientX, sy:t.clientY, el };
+  clearTimeout(tTimer); tTimer = setTimeout(() => { if (tStart) lift(tStart.el, tStart.x, tStart.y); }, 200);
+}, { passive:true });
+room.addEventListener("touchmove", e => {
+  const t = e.touches[0]; if (!t) return;
+  if (drag) { e.preventDefault(); move(t.clientX, t.clientY); if (Math.hypot(t.clientX - drag.sx, t.clientY - drag.sy) > 12) drag.moved = true; return; }
+  if (tStart) { tStart.x = t.clientX; tStart.y = t.clientY;
+    if (Math.hypot(t.clientX - tStart.sx, t.clientY - tStart.sy) > 10) { clearTimeout(tTimer); tStart = null; } /* moved before the hold finished: it's a scroll */ }
+}, { passive:false });
+const tEnd = () => { clearTimeout(tTimer); tStart = null; if (drag) drop(); };
+addEventListener("touchend", tEnd); addEventListener("touchcancel", tEnd);
+room.addEventListener("contextmenu", e => { if (e.target.closest(".item")) e.preventDefault(); });
+/* tap / click / keyboard: open the card directly */
+room.addEventListener("click", e => { const el = e.target.closest(".item"); if (!el || suppressClick) return; Snd.play("coins"); openCard(+el.dataset.i); });
 </script>
 </body>
 </html>
