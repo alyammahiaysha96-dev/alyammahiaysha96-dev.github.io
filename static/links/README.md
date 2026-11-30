@@ -1,15 +1,17 @@
-# /links/ — Digital Planners & Printables link-in-bio page
+# /links/ — "The Private Vault" link-in-bio page (Paycheck Planner Co.)
 
 Live: https://alyammahiaysha96-dev.github.io/links/
 
-Files: `static/links/index.html` (the whole page) and `static/links/img/` (images).
-Images are stored as base64 text (`*.jpg.b64`) because they are committed through the
-GitHub connector; the workflow step "Decode binary assets" turns them back into real
-files at build time. Plain .jpg/.png files committed normally also work.
+`static/links/index.html` is the whole page (no libraries). Product images load from the Shopify CDN
+(each product's first store image = the gift mockup), resized with `?width=360` (shelf) and `?width=720` (card).
+`static/links/img/` still holds the logo, favicon and og image.
+
+Source + builder on the box: `/workspace/links-vault/src/template.html` + `build.py` (reads the store's /products.json
+so prices are always the store's prices). Skip intro for testing: `/links/?intro=0`.
 
 ## Add a product
-1. Add an image: `static/links/img/<slug>.jpg.b64` (base64 of a ~640px wide JPG, under ~120 KB).
-2. In `static/links/index.html`, copy one `{ ... }` block in the `PRODUCTS` array and edit
-   name, sub, price, link (Stripe payment link), img ("img/<slug>.jpg"), badge ("NEW" or "").
-   Order in the array = order on the page. Also add a line to the `<noscript>` list.
-3. Commit to `main`; the Hugo workflow redeploys in ~1 minute.
+In `index.html`, copy one `{ ... }` object in `PRODUCTS` and set name, sub, gift, price (the store price),
+link (Shopify product URL), img (Shopify CDN image URL, no width param), shelf (Bundles | Planners | Holiday | Study | Faith).
+Also add a line to the `<noscript>` list. Commit to `main`; the Hugo workflow redeploys in ~1 minute.
+
+Note: when committing through the GitHub connector, do not put HTML entities like `&` in the file — the connector decodes them.
