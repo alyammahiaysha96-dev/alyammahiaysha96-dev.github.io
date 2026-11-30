@@ -360,7 +360,7 @@ const today = dubaiDate();
 const BF_ON = today >= "2026-11-20" && today <= "2026-12-03";
 const money = n => (Number.isInteger(n) ? "$" + n : "$" + n.toFixed(2));
 const salePrice = n => Math.round(n * 0.7 * 100) / 100;
-const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&","<":"<",">":">",'"':"""}[c]));
+const esc = s => String(s).replace(/[&<>"]/g, c => "&#" + c.charCodeAt(0) + ";");
 const reduced = matchMedia("(prefers-reduced-motion: reduce)").matches;
 const $ = id => document.getElementById(id);
 
