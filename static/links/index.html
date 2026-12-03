@@ -556,5 +556,6 @@ room.addEventListener("contextmenu", e => { if (e.target.closest(".item")) e.pre
 /* tap / click / keyboard: open the card directly */
 room.addEventListener("click", e => { const el = e.target.closest(".item"); if (!el || suppressClick) return; Snd.play("coins"); openCard(+el.dataset.i); });
 </script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "e5fdb0440670478492af8218c13faad0"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>
